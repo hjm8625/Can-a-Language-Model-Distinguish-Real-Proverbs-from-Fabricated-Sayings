@@ -8,9 +8,10 @@ from pathlib import Path
 
 SEED = 42
 SAMPLE_SIZE = 40
-ROOT = Path(__file__).resolve().parent
-SOURCE = ROOT / "model_inputs_seed42.csv"
-OUTPUT = ROOT / "label_order_inputs_seed42.csv"
+ROOT = Path(__file__).resolve().parent.parent
+RESULTS = ROOT / "results"
+SOURCE = RESULTS / "model_inputs_seed42.csv"
+OUTPUT = RESULTS / "label_order_inputs_seed42.csv"
 
 
 def main():

@@ -7,7 +7,8 @@ from collections import Counter
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
+RESULTS = ROOT / "results"
 SEED = 42
 CATEGORIES = ("high_real", "low_real", "altered", "novel")
 SAMPLES_PER_OUTCOME = 2
@@ -30,10 +31,10 @@ def write_csv(path, fieldnames, rows):
 
 
 def main():
-    inputs = read_by_id(ROOT / "model_inputs_seed42.csv")
-    answer_key = read_by_id(ROOT / "answer_key_seed42.csv")
-    qwen = read_by_id(ROOT / "qwen_predictions.csv")
-    retrieval = read_by_id(ROOT / "retrieval_baseline_predictions.csv")
+    inputs = read_by_id(RESULTS / "model_inputs_seed42.csv")
+    answer_key = read_by_id(RESULTS / "answer_key_seed42.csv")
+    qwen = read_by_id(RESULTS / "qwen_predictions.csv")
+    retrieval = read_by_id(RESULTS / "retrieval_baseline_predictions.csv")
     final_data = {row["id"]: row for row in read_csv(ROOT / "final_dataset_200.csv")}
 
     joined = []
@@ -93,13 +94,13 @@ def main():
         "retrieval_similarity",
         "nearest_wiktionary_proverb",
     ]
-    write_csv(ROOT / "sampled_examples.csv", sample_fields, sampled)
+    write_csv(RESULTS / "sampled_examples.csv", sample_fields, sampled)
 
     disagreements = [
         row for row in joined if row["qwen_prediction"] != row["retrieval_prediction"]
     ]
     write_csv(
-        ROOT / "model_disagreements.csv",
+        RESULTS / "model_disagreements.csv",
         sample_fields[1:],
         disagreements,
     )
@@ -124,7 +125,7 @@ def main():
             }
         )
     write_csv(
-        ROOT / "analysis_summary.csv",
+        RESULTS / "analysis_summary.csv",
         [
             "category",
             "n",

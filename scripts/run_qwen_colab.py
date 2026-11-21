@@ -53,9 +53,9 @@ Label:"""
 
 def parse_args():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--input", default="model_inputs_seed42.csv")
-    parser.add_argument("--output", default="qwen_predictions.csv")
-    parser.add_argument("--metadata", default="qwen_run_metadata.json")
+    parser.add_argument("--input", default="results/model_inputs_seed42.csv")
+    parser.add_argument("--output", default="results/qwen_predictions.csv")
+    parser.add_argument("--metadata", default="results/qwen_run_metadata.json")
     parser.add_argument("--batch-size", type=int, default=8)
     parser.add_argument("--max-new-tokens", type=int, default=8)
     parser.add_argument(

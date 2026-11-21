@@ -10,12 +10,13 @@ from collections import Counter
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parent
-INPUTS = ROOT / "model_inputs_seed42.csv"
-ANSWER_KEY = ROOT / "answer_key_seed42.csv"
+ROOT = Path(__file__).resolve().parent.parent
+RESULTS = ROOT / "results"
+INPUTS = RESULTS / "model_inputs_seed42.csv"
+ANSWER_KEY = RESULTS / "answer_key_seed42.csv"
 REFERENCE = ROOT / "wiktionary_proverbs_reference.csv"
-RETRIEVAL_OUTPUT = ROOT / "retrieval_baseline_predictions.csv"
-METRICS_OUTPUT = ROOT / "baseline_metrics.json"
+RETRIEVAL_OUTPUT = RESULTS / "retrieval_baseline_predictions.csv"
+METRICS_OUTPUT = RESULTS / "baseline_metrics.json"
 
 SIMILARITY_THRESHOLD = 0.80
 USER_AGENT = "NLP-HW2-ProverbStudy/1.0 (educational research)"

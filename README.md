@@ -41,34 +41,34 @@ The existing Qwen prediction files are included, so the evaluation steps can be 
 Run the following commands from the repository root:
 
 ```bash
-python3 prepare_eval.py
-python3 run_baselines.py
+python3 scripts/prepare_eval.py
+python3 scripts/run_baselines.py
 
-python3 run_qwen_colab.py \
-  --input model_inputs_seed42.csv \
-  --output qwen_predictions.csv \
-  --metadata qwen_run_metadata.json \
+python3 scripts/run_qwen_colab.py \
+  --input results/model_inputs_seed42.csv \
+  --output results/qwen_predictions.csv \
+  --metadata results/qwen_run_metadata.json \
   --batch-size 8 \
   --max-new-tokens 8 \
   --overwrite
 
-python3 prepare_label_order_check.py
+python3 scripts/prepare_label_order_check.py
 
-python3 run_qwen_colab.py \
-  --input label_order_inputs_seed42.csv \
-  --output qwen_label_order_predictions.csv \
-  --metadata qwen_label_order_metadata.json \
+python3 scripts/run_qwen_colab.py \
+  --input results/label_order_inputs_seed42.csv \
+  --output results/qwen_label_order_predictions.csv \
+  --metadata results/qwen_label_order_metadata.json \
   --batch-size 8 \
   --max-new-tokens 8 \
   --label-order reversed \
   --overwrite
 
-python3 evaluate_label_order.py
-python3 evaluate_qwen.py
-python3 generate_analysis_examples.py
+python3 scripts/evaluate_label_order.py
+python3 scripts/evaluate_qwen.py
+python3 scripts/generate_analysis_examples.py
 ```
 
-Do not paste `run_qwen_colab.py` directly into a notebook cell. Invoke it with `!python3` as shown in `nlp_hw2.ipynb`; otherwise Jupyter's internal `-f` argument may interfere with command-line parsing.
+Do not paste `scripts/run_qwen_colab.py` directly into a notebook cell. Invoke it with `!python3` as shown in `nlp_hw2.ipynb`; otherwise Jupyter's internal `-f` argument may interfere with command-line parsing.
 
 ## Environment
 
@@ -102,13 +102,13 @@ The non-neural data and evaluation scripts use only the Python standard library.
 ### Notebook and scripts
 
 - `nlp_hw2.ipynb`: complete Colab execution order
-- `prepare_eval.py`: creates blind model inputs and the answer key
-- `run_baselines.py`: runs the Wiktionary retrieval baseline
-- `run_qwen_colab.py`: runs main or reversed-label Qwen inference
-- `prepare_label_order_check.py`: samples the 40-item control subset
-- `evaluate_label_order.py`: calculates label-order agreement
-- `evaluate_qwen.py`: produces the main, category, and hypothesis results
-- `generate_analysis_examples.py`: samples cases and analyzes errors
+- `scripts/prepare_eval.py`: creates blind model inputs and the answer key
+- `scripts/run_baselines.py`: runs the Wiktionary retrieval baseline
+- `scripts/run_qwen_colab.py`: runs main or reversed-label Qwen inference
+- `scripts/prepare_label_order_check.py`: samples the 40-item control subset
+- `scripts/evaluate_label_order.py`: calculates label-order agreement
+- `scripts/evaluate_qwen.py`: produces the main, category, and hypothesis results
+- `scripts/generate_analysis_examples.py`: samples cases and analyzes errors
 
 ### Source data
 
@@ -120,33 +120,35 @@ The non-neural data and evaluation scripts use only the Python standard library.
 
 ### Saved model outputs
 
-- `qwen_predictions.csv`: main predictions for 200 items
-- `qwen_run_metadata.json`: main inference prompt and environment
-- `qwen_label_order_predictions.csv`: reversed-label predictions for 40 items
-- `qwen_label_order_metadata.json`: reversed-label inference settings
+- `results/qwen_predictions.csv`: main predictions for 200 items
+- `results/qwen_run_metadata.json`: main inference prompt and environment
+- `results/qwen_label_order_predictions.csv`: reversed-label predictions for 40 items
+- `results/qwen_label_order_metadata.json`: reversed-label inference settings
 
 ### Generated evaluation outputs
 
-- `main_results.csv`: Qwen and retrieval comparison
-- `category_results.csv`: performance by the four data categories
-- `hypothesis_results.csv`: H1/H2 differences and bootstrap intervals
-- `qwen_metrics.json`: complete quantitative metrics
-- `qwen_errors.csv`: all 47 Qwen errors
-- `label_order_results.json`: label-order agreement
-- `label_order_changed_items.csv`: the two changed predictions
-- `sampled_examples.csv`: seeded random success/failure examples
-- `model_disagreements.csv`: Qwen/retrieval disagreements
-- `analysis_summary.csv` and `error_analysis.md`: analysis summaries
+- `results/model_inputs_seed42.csv` and `results/answer_key_seed42.csv`: shuffled blind input and answer key
+- `results/label_order_inputs_seed42.csv`: fixed 40-item control subset
+- `results/main_results.csv`: Qwen and retrieval comparison
+- `results/category_results.csv`: performance by the four data categories
+- `results/hypothesis_results.csv`: H1/H2 differences and bootstrap intervals
+- `results/qwen_metrics.json`: complete quantitative metrics
+- `results/qwen_errors.csv`: all 47 Qwen errors
+- `results/label_order_results.json`: label-order agreement
+- `results/label_order_changed_items.csv`: the two changed predictions
+- `results/sampled_examples.csv`: seeded random success/failure examples
+- `results/model_disagreements.csv`: Qwen/retrieval disagreements
+- `results/analysis_summary.csv`: analysis summary
 
 ## Output-to-table map
 
 | Reported content | Output | Reproduction command |
 |---|---|---|
-| Main system results | `main_results.csv` | `python3 evaluate_qwen.py` |
-| Category results | `category_results.csv` | `python3 evaluate_qwen.py` |
-| H1 and H2 | `hypothesis_results.csv` | `python3 evaluate_qwen.py` |
-| Label-order control | `label_order_results.json` | `python3 evaluate_label_order.py` |
-| Random examples and errors | `sampled_examples.csv`, `qwen_errors.csv` | `python3 generate_analysis_examples.py` |
+| Main system results | `results/main_results.csv` | `python3 scripts/evaluate_qwen.py` |
+| Category results | `results/category_results.csv` | `python3 scripts/evaluate_qwen.py` |
+| H1 and H2 | `results/hypothesis_results.csv` | `python3 scripts/evaluate_qwen.py` |
+| Label-order control | `results/label_order_results.json` | `python3 scripts/evaluate_label_order.py` |
+| Random examples and errors | `results/sampled_examples.csv`, `results/qwen_errors.csv` | `python3 scripts/generate_analysis_examples.py` |
 
 The retrieval inventory is frozen in the repository, so reproduction does not depend on the current contents of Wiktionary.
 

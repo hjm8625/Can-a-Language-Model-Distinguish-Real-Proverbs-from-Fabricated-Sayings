@@ -7,10 +7,11 @@ from pathlib import Path
 
 
 SEED = 42
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
+RESULTS = ROOT / "results"
 SOURCE = ROOT / "final_dataset_200.csv"
-MODEL_INPUTS = ROOT / "model_inputs_seed42.csv"
-ANSWER_KEY = ROOT / "answer_key_seed42.csv"
+MODEL_INPUTS = RESULTS / "model_inputs_seed42.csv"
+ANSWER_KEY = RESULTS / "answer_key_seed42.csv"
 
 
 def write_csv(path, fieldnames, rows):
@@ -21,6 +22,7 @@ def write_csv(path, fieldnames, rows):
 
 
 def main():
+    RESULTS.mkdir(exist_ok=True)
     with SOURCE.open(encoding="utf-8", newline="") as file:
         rows = list(csv.DictReader(file))
 

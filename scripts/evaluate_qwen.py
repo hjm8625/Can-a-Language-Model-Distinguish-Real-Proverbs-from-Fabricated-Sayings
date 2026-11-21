@@ -8,19 +8,20 @@ from collections import Counter
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parent
-INPUTS = ROOT / "model_inputs_seed42.csv"
-ANSWER_KEY = ROOT / "answer_key_seed42.csv"
-QWEN_PREDICTIONS = ROOT / "qwen_predictions.csv"
-RETRIEVAL_PREDICTIONS = ROOT / "retrieval_baseline_predictions.csv"
-LABEL_ORDER_PREDICTIONS = ROOT / "qwen_label_order_predictions.csv"
-LABEL_ORDER_SUBSET = ROOT / "label_order_inputs_seed42.csv"
+ROOT = Path(__file__).resolve().parent.parent
+RESULTS = ROOT / "results"
+INPUTS = RESULTS / "model_inputs_seed42.csv"
+ANSWER_KEY = RESULTS / "answer_key_seed42.csv"
+QWEN_PREDICTIONS = RESULTS / "qwen_predictions.csv"
+RETRIEVAL_PREDICTIONS = RESULTS / "retrieval_baseline_predictions.csv"
+LABEL_ORDER_PREDICTIONS = RESULTS / "qwen_label_order_predictions.csv"
+LABEL_ORDER_SUBSET = RESULTS / "label_order_inputs_seed42.csv"
 
-METRICS_OUTPUT = ROOT / "qwen_metrics.json"
-ERRORS_OUTPUT = ROOT / "qwen_errors.csv"
-MAIN_RESULTS_OUTPUT = ROOT / "main_results.csv"
-CATEGORY_RESULTS_OUTPUT = ROOT / "category_results.csv"
-HYPOTHESIS_RESULTS_OUTPUT = ROOT / "hypothesis_results.csv"
+METRICS_OUTPUT = RESULTS / "qwen_metrics.json"
+ERRORS_OUTPUT = RESULTS / "qwen_errors.csv"
+MAIN_RESULTS_OUTPUT = RESULTS / "main_results.csv"
+CATEGORY_RESULTS_OUTPUT = RESULTS / "category_results.csv"
+HYPOTHESIS_RESULTS_OUTPUT = RESULTS / "hypothesis_results.csv"
 
 BOOTSTRAP_SEED = 42
 BOOTSTRAP_SAMPLES = 10_000

@@ -6,12 +6,13 @@ import json
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parent
-NORMAL = ROOT / "qwen_predictions.csv"
-REVERSED = ROOT / "qwen_label_order_predictions.csv"
-SUBSET = ROOT / "label_order_inputs_seed42.csv"
-OUTPUT = ROOT / "label_order_results.json"
-CHANGED = ROOT / "label_order_changed_items.csv"
+ROOT = Path(__file__).resolve().parent.parent
+RESULTS = ROOT / "results"
+NORMAL = RESULTS / "qwen_predictions.csv"
+REVERSED = RESULTS / "qwen_label_order_predictions.csv"
+SUBSET = RESULTS / "label_order_inputs_seed42.csv"
+OUTPUT = RESULTS / "label_order_results.json"
+CHANGED = RESULTS / "label_order_changed_items.csv"
 
 
 def read_by_id(path):
