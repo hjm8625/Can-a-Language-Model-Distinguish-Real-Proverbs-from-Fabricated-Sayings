@@ -72,13 +72,11 @@ Do not paste `scripts/run_qwen_colab.py` directly into a notebook cell. Invoke i
 
 ## Environment
 
-The recorded Qwen runs used:
+The Qwen experiments were run in a Google Colab GPU runtime with the following settings:
 
 - Model: `Qwen/Qwen2.5-3B-Instruct`
 - GPU: NVIDIA Tesla T4
 - Precision: float16
-- CUDA: 13.0
-- PyTorch: 2.14.1+cu130
 - Transformers: 5.22.1
 - Batch size: 8
 - Maximum new tokens: 8

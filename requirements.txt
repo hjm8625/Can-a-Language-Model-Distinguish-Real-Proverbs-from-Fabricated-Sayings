@@ -2,6 +2,3 @@
 transformers==5.22.1
 accelerate>=0.34,<2
 tqdm>=4.66,<5
-
-# The recorded run used the CUDA-compatible PyTorch build supplied by Colab:
-# torch==2.14.1+cu130
