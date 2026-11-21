@@ -1,0 +1,23 @@
+{
+  "settings": {
+    "retrieval_reference": "Wiktionary Category:English proverbs",
+    "reference_size": 1598,
+    "similarity": "Jaccard similarity over character 3-5 grams",
+    "similarity_threshold": 0.8,
+    "threshold_selection": "fixed before evaluation"
+  },
+  "retrieval": {
+    "accuracy": 0.835,
+    "macro_f1": 0.8303821541466424,
+    "category_accuracy": {
+      "altered": 1.0,
+      "high_real": 0.6,
+      "low_real": 0.74,
+      "novel": 1.0
+    },
+    "prediction_counts": {
+      "real": 67,
+      "fabricated": 133
+    }
+  }
+}

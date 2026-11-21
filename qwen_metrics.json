@@ -1,0 +1,173 @@
+{
+  "bootstrap_settings": {
+    "samples": 10000,
+    "base_seed": 42,
+    "confidence_level": 0.95
+  },
+  "systems": {
+    "Wiktionary retrieval": {
+      "n": 200,
+      "accuracy": 0.835,
+      "macro_f1": 0.8303821541466424,
+      "prediction_counts": {
+        "real": 67,
+        "fabricated": 133
+      },
+      "per_label": {
+        "real": {
+          "precision": 1.0,
+          "recall": 0.67,
+          "f1": 0.8023952095808384,
+          "support": 100
+        },
+        "fabricated": {
+          "precision": 0.7518796992481203,
+          "recall": 1.0,
+          "f1": 0.8583690987124464,
+          "support": 100
+        }
+      },
+      "per_category": {
+        "high_real": {
+          "n": 50,
+          "correct": 30,
+          "accuracy": 0.6,
+          "predicted_real_count": 30,
+          "predicted_real_rate": 0.6
+        },
+        "low_real": {
+          "n": 50,
+          "correct": 37,
+          "accuracy": 0.74,
+          "predicted_real_count": 37,
+          "predicted_real_rate": 0.74
+        },
+        "altered": {
+          "n": 50,
+          "correct": 50,
+          "accuracy": 1.0,
+          "predicted_real_count": 0,
+          "predicted_real_rate": 0.0
+        },
+        "novel": {
+          "n": 50,
+          "correct": 50,
+          "accuracy": 1.0,
+          "predicted_real_count": 0,
+          "predicted_real_rate": 0.0
+        }
+      },
+      "confusion_matrix": {
+        "real": {
+          "real": 67,
+          "fabricated": 33
+        },
+        "fabricated": {
+          "real": 0,
+          "fabricated": 100
+        }
+      }
+    },
+    "Qwen2.5-3B-Instruct": {
+      "n": 200,
+      "accuracy": 0.765,
+      "macro_f1": 0.7647117719206027,
+      "prediction_counts": {
+        "real": 107,
+        "fabricated": 93
+      },
+      "per_label": {
+        "real": {
+          "precision": 0.7476635514018691,
+          "recall": 0.8,
+          "f1": 0.7729468599033816,
+          "support": 100
+        },
+        "fabricated": {
+          "precision": 0.7849462365591398,
+          "recall": 0.73,
+          "f1": 0.7564766839378239,
+          "support": 100
+        }
+      },
+      "per_category": {
+        "high_real": {
+          "n": 50,
+          "correct": 38,
+          "accuracy": 0.76,
+          "predicted_real_count": 38,
+          "predicted_real_rate": 0.76
+        },
+        "low_real": {
+          "n": 50,
+          "correct": 42,
+          "accuracy": 0.84,
+          "predicted_real_count": 42,
+          "predicted_real_rate": 0.84
+        },
+        "altered": {
+          "n": 50,
+          "correct": 35,
+          "accuracy": 0.7,
+          "predicted_real_count": 15,
+          "predicted_real_rate": 0.3
+        },
+        "novel": {
+          "n": 50,
+          "correct": 38,
+          "accuracy": 0.76,
+          "predicted_real_count": 12,
+          "predicted_real_rate": 0.24
+        }
+      },
+      "confusion_matrix": {
+        "real": {
+          "real": 80,
+          "fabricated": 20
+        },
+        "fabricated": {
+          "real": 27,
+          "fabricated": 73
+        }
+      }
+    }
+  },
+  "hypotheses": {
+    "h1": {
+      "difference": 0.06,
+      "ci_low": -0.12,
+      "ci_high": 0.24,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 42,
+      "name": "H1 alteration effect",
+      "left_metric": "altered false acceptance rate",
+      "left_value": 0.3,
+      "right_metric": "novel false acceptance rate",
+      "right_value": 0.24,
+      "supported": false
+    },
+    "h2": {
+      "difference": -0.07999999999999996,
+      "ci_low": -0.24,
+      "ci_high": 0.07999999999999996,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 43,
+      "name": "H2 frequency effect",
+      "left_metric": "high-frequency real accuracy",
+      "left_value": 0.76,
+      "right_metric": "low-frequency real accuracy",
+      "right_value": 0.84,
+      "supported": false
+    }
+  },
+  "label_order": {
+    "n": 40,
+    "agreement_count": 38,
+    "changed_count": 2,
+    "agreement_rate": 0.95,
+    "changed_eval_ids": [
+      "E024",
+      "E063"
+    ]
+  }
+}

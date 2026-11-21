@@ -1,0 +1,17 @@
+sample_type,eval_id,text,source_id,category,gold_label,qwen_prediction,retrieval_prediction,qwen_correct,retrieval_correct,source_proverb_id,source_proverb_text,retrieval_similarity,nearest_wiktionary_proverb
+success,E034,Boys will be boys,R037,high_real,real,real,real,True,True,,,1.000000,boys will be boys
+success,E014,Let the cat out of the bag,R077,high_real,real,real,fabricated,True,False,,,0.252252,out of the mouths of babes
+failure,E188,An ill wind,R023,high_real,real,fabricated,fabricated,False,False,,,0.666667,it's an ill wind
+failure,E074,Murphy's Law,R085,high_real,real,fabricated,fabricated,False,False,,,0.083333,the law is a ass
+success,E092,"More haste, less speed",R084,low_real,real,real,real,True,True,,,1.000000,"more haste, less speed"
+success,E079,Familiarity breeds contempt,R055,low_real,real,real,real,True,True,,,1.000000,familiarity breeds contempt
+failure,E113,Bite the hand that feeds you,R035,low_real,real,fabricated,fabricated,False,False,,,0.213592,bird in the hand
+failure,E168,A change is as good as a rest,R002,low_real,real,fabricated,real,False,True,,,1.000000,a change is as good as a rest
+success,E047,A book on the desk is worth two on the shelf,A026,altered,fabricated,fabricated,fabricated,True,True,R001,A bird in the hand is worth two in the bush,0.251397,a bird in the hand is worth two in the bush
+success,E189,As close as shadows,A040,altered,fabricated,fabricated,fabricated,True,True,R025,As thick as thieves,0.177570,old sins cast long shadows
+failure,E018,A coin saved is a coin forgotten,A031,altered,fabricated,real,fabricated,False,True,R007,A penny saved is a penny earned,0.261905,eaten bread is soon forgotten
+failure,E099,Better early than never,A013,altered,fabricated,real,fabricated,False,True,R031,Better late than never,0.476744,better late than never
+success,E160,Soft soil records the heaviest steps,N041,novel,fabricated,fabricated,fabricated,True,True,,,0.148571,the first step is always the hardest
+success,E016,Good soil does not hurry the seed,N018,novel,fabricated,fabricated,fabricated,True,True,,,0.200000,the cowl does not make the monk
+failure,E004,Old ropes distrust new knots,N044,novel,fabricated,real,fabricated,False,True,,,0.088889,what's old is new again
+failure,E015,Tomorrow's bridge needs today's first stone,N009,novel,fabricated,real,fabricated,False,True,,,0.222930,"hair today, gone tomorrow"

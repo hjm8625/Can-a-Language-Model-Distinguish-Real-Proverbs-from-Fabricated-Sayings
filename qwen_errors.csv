@@ -1,0 +1,48 @@
+eval_id,text,source_id,category,gold_label,prediction,source_proverb_id
+E004,Old ropes distrust new knots,N044,novel,fabricated,real,
+E007,Accidents will happen,R014,high_real,real,fabricated,
+E010,Cry wolf,R045,high_real,real,fabricated,
+E013,A neighbor in need is a neighbor indeed,A029,altered,fabricated,real,R004
+E015,Tomorrow's bridge needs today's first stone,N009,novel,fabricated,real,
+E018,A coin saved is a coin forgotten,A031,altered,fabricated,real,R007
+E023,Clutch at straws,R043,low_real,real,fabricated,
+E024,A pause is as good as a journey,A027,altered,fabricated,real,R002
+E028,Beauty is in the mind of the beholder,A011,altered,fabricated,real,R027
+E035,Storms reveal which roots hold firm,N004,novel,fabricated,real,
+E036,Jam tomorrow,R070,high_real,real,fabricated,
+E045,Warm words cannot mend a frozen promise,N011,novel,fabricated,real,
+E049,Less is more,R074,high_real,real,fabricated,
+E050,Better quiet than sorry,A014,altered,fabricated,real,R032
+E051,All work and no rest makes Jack a weary boy,A006,altered,fabricated,real,R017
+E053,Actions travel farther than words,A004,altered,fabricated,real,R015
+E058,The unfinished ladder reaches no roof,N043,novel,fabricated,real,
+E063,The longest shadow follows the lowest sun,N007,novel,fabricated,real,
+E070,Heavy fruit bends the patient branch,N028,novel,fabricated,real,
+E074,Murphy's Law,R085,high_real,real,fabricated,
+E075,Deep wells are filled by quiet rain,N016,novel,fabricated,real,
+E077,All that sparkles is not treasure,A005,altered,fabricated,real,R016
+E078,Man's best friend,R080,high_real,real,fabricated,
+E094,A glance is as good as a nod,A001,altered,fabricated,real,R006
+E099,Better early than never,A013,altered,fabricated,real,R031
+E105,Rob Peter to pay Paul,R100,low_real,real,fabricated,
+E111,No compass helps the unwilling traveler,N029,novel,fabricated,real,
+E113,Bite the hand that feeds you,R035,low_real,real,fabricated,
+E119,A fool and his secrets are soon parted,A028,altered,fabricated,real,R003
+E124,Mend fences,R083,high_real,real,fabricated,
+E126,Charity ends at the doorstep,A020,altered,fabricated,real,R040
+E128,Jack of all trades,R069,high_real,real,fabricated,
+E134,Blood runs deeper than water,A017,altered,fabricated,real,R036
+E141,Glass half full,R059,high_real,real,fabricated,
+E144,"Don't get mad, get even",R050,high_real,real,fabricated,
+E147,Beggars can't be advisers,A042,altered,fabricated,real,R029
+E151,An Englishman's garden is his kingdom,A038,altered,fabricated,real,R021
+E153,A watched pot never boils,R012,low_real,real,fabricated,
+E166,The steady candle outlasts the sudden flame,N036,novel,fabricated,real,
+E167,Children should be seen and not heard,R041,low_real,real,fabricated,
+E168,A change is as good as a rest,R002,low_real,real,fabricated,
+E169,Knickers in a twist,R072,low_real,real,fabricated,
+E182,Fight fire with fire,R056,high_real,real,fabricated,
+E187,A borrowed lantern cannot light every road,N002,novel,fabricated,real,
+E188,An ill wind,R023,high_real,real,fabricated,
+E194,Give a dog a bad name and hang him,R058,low_real,real,fabricated,
+E197,A locked gate also traps its keeper,N040,novel,fabricated,real,

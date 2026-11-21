@@ -1,0 +1,9 @@
+model,category,n,accuracy,predicted_real_rate
+Wiktionary retrieval,high_real,50,0.6000,0.6000
+Wiktionary retrieval,low_real,50,0.7400,0.7400
+Wiktionary retrieval,altered,50,1.0000,0.0000
+Wiktionary retrieval,novel,50,1.0000,0.0000
+Qwen2.5-3B-Instruct,high_real,50,0.7600,0.7600
+Qwen2.5-3B-Instruct,low_real,50,0.8400,0.8400
+Qwen2.5-3B-Instruct,altered,50,0.7000,0.3000
+Qwen2.5-3B-Instruct,novel,50,0.7600,0.2400

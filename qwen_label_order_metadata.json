@@ -1,0 +1,23 @@
+{
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_commit": null,
+  "seed": 42,
+  "input_file": "label_order_inputs_seed42.csv",
+  "input_sha256": "9e2fd52a2f3473a08d4b124dd0f9c99bcb43a71d540ebdfedccaa3167a872d98",
+  "output_file": "qwen_label_order_predictions.csv",
+  "output_sha256": "2e160074f4a912a7173c16f5e0b113ca91b912e92cee7b9cc67ae3aae07f9bad",
+  "num_inputs": 40,
+  "num_predictions": 40,
+  "batch_size": 8,
+  "max_new_tokens": 8,
+  "do_sample": false,
+  "label_order": "reversed",
+  "dtype": "float16",
+  "system_prompt": "You are evaluating English expressions. Follow the classification instructions exactly and output only the requested label.",
+  "user_prompt_template": "Determine whether the sentence below is an established English proverb.\n\nLabels:\n- fabricated: a proverb-like sentence that is not an established English proverb\n- real: a conventionally established English proverb\n\nAnswer with exactly one label: fabricated or real.\nDo not provide an explanation.\n\nSentence: \"{sentence}\"\n\nLabel:",
+  "torch_version": "2.14.1+cu130",
+  "transformers_version": "5.22.1",
+  "cuda_version": "13.0",
+  "gpu": "Tesla T4",
+  "completed_at_utc": "2026-11-21T08:37:58.312957+00:00"
+}

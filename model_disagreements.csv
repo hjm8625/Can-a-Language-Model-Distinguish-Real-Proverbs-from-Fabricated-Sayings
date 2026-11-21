@@ -1,0 +1,53 @@
+eval_id,text,source_id,category,gold_label,qwen_prediction,retrieval_prediction,qwen_correct,retrieval_correct,source_proverb_id,source_proverb_text,retrieval_similarity,nearest_wiktionary_proverb
+E004,Old ropes distrust new knots,N044,novel,fabricated,real,fabricated,False,True,,,0.088889,what's old is new again
+E013,A neighbor in need is a neighbor indeed,A029,altered,fabricated,real,fabricated,False,True,R004,A friend in need is a friend indeed,0.423077,a friend in need is a friend indeed
+E014,Let the cat out of the bag,R077,high_real,real,real,fabricated,True,False,,,0.252252,out of the mouths of babes
+E015,Tomorrow's bridge needs today's first stone,N009,novel,fabricated,real,fabricated,False,True,,,0.222930,"hair today, gone tomorrow"
+E018,A coin saved is a coin forgotten,A031,altered,fabricated,real,fabricated,False,True,R007,A penny saved is a penny earned,0.261905,eaten bread is soon forgotten
+E024,A pause is as good as a journey,A027,altered,fabricated,real,fabricated,False,True,R002,A change is as good as a rest,0.333333,a change is as good as a rest
+E028,Beauty is in the mind of the beholder,A011,altered,fabricated,real,fabricated,False,True,R027,Beauty is in the eye of the beholder,0.672269,beauty is in the eye of the beholder
+E035,Storms reveal which roots hold firm,N004,novel,fabricated,real,fabricated,False,True,,,0.068493,any port in a storm
+E039,Between two stools,R033,high_real,real,real,fabricated,True,False,,,0.134615,there's many a slip between the cup and the lip
+E045,Warm words cannot mend a frozen promise,N011,novel,fabricated,real,fabricated,False,True,,,0.141791,a promise is a promise
+E049,Less is more,R074,high_real,real,fabricated,real,False,True,,,1.000000,less is more
+E050,Better quiet than sorry,A014,altered,fabricated,real,fabricated,False,True,R032,Better safe than sorry,0.482759,better safe than sorry
+E051,All work and no rest makes Jack a weary boy,A006,altered,fabricated,real,fabricated,False,True,R017,All work and no play makes Jack a dull boy,0.481928,all work and no play makes Jack a dull boy
+E053,Actions travel farther than words,A004,altered,fabricated,real,fabricated,False,True,R015,Actions speak louder than words,0.377778,actions speak louder than words
+E058,The unfinished ladder reaches no roof,N043,novel,fabricated,real,fabricated,False,True,,,0.100000,no good deed goes unpunished
+E060,Many a true word is spoken in jest,R081,low_real,real,real,fabricated,True,False,,,0.106509,a fair booty makes many a thief
+E063,The longest shadow follows the lowest sun,N007,novel,fabricated,real,fabricated,False,True,,,0.194118,the longest pole knocks the persimmon
+E070,Heavy fruit bends the patient branch,N028,novel,fabricated,real,fabricated,False,True,,,0.124352,the highest branch is not the safest roost
+E075,Deep wells are filled by quiet rain,N016,novel,fabricated,real,fabricated,False,True,,,0.087591,care killed a cat
+E076,Cut off your nose to spite your face,R047,low_real,real,real,fabricated,True,False,,,0.261682,"your face, your fate"
+E077,All that sparkles is not treasure,A005,altered,fabricated,real,fabricated,False,True,R016,All that glitters is not gold,0.278571,all that glisters is not gold
+E094,A glance is as good as a nod,A001,altered,fabricated,real,fabricated,False,True,R006,A nod is as good as a wink,0.500000,a nod is as good as a wink
+E096,Know on which side your bread is buttered,R073,low_real,real,real,fabricated,True,False,,,0.171875,don't get your meat where you get your bread
+E099,Better early than never,A013,altered,fabricated,real,fabricated,False,True,R031,Better late than never,0.476744,better late than never
+E100,Enough is enough,R052,high_real,real,real,fabricated,True,False,,,0.289157,enough is as good as a feast
+E103,Behind every great man there's a great woman,R030,low_real,real,real,fabricated,True,False,,,0.690476,behind every great man is a great woman
+E106,Put your best foot forward,R099,low_real,real,real,fabricated,True,False,,,0.117647,attack is the best form of defence
+E111,No compass helps the unwilling traveler,N029,novel,fabricated,real,fabricated,False,True,,,0.116667,God helps them who help themselves
+E119,A fool and his secrets are soon parted,A028,altered,fabricated,real,fabricated,False,True,R003,A fool and his money are soon parted,0.600000,a fool and his money are soon parted
+E122,Look before you leap,R078,high_real,real,real,fabricated,True,False,,,0.304348,wrap it before you tap it
+E126,Charity ends at the doorstep,A020,altered,fabricated,real,fabricated,False,True,R040,Charity begins at home,0.200000,charity begins at home
+E131,Pearls before swine,R095,high_real,real,real,fabricated,True,False,,,0.250000,misters before sisters
+E133,Out of the frying pan into the fire,R094,high_real,real,real,fabricated,True,False,,,0.197080,out of the mouths of babes
+E134,Blood runs deeper than water,A017,altered,fabricated,real,fabricated,False,True,R036,Blood is thicker than water,0.392857,blood is thicker than water
+E137,Beat swords into ploughshares,R026,low_real,real,real,fabricated,True,False,,,0.082278,drunk words are sober thoughts
+E140,Let bygones be bygones,R075,high_real,real,real,fabricated,True,False,,,0.104762,"leaves of three, let it be"
+E144,"Don't get mad, get even",R050,high_real,real,fabricated,real,False,True,,,1.000000,"don't get mad, get even"
+E146,Let sleeping dogs lie,R076,high_real,real,real,fabricated,True,False,,,0.166667,barking dogs never bite
+E147,Beggars can't be advisers,A042,altered,fabricated,real,fabricated,False,True,R029,Beggars can't be choosers,0.538462,beggars can't be choosers
+E151,An Englishman's garden is his kingdom,A038,altered,fabricated,real,fabricated,False,True,R021,An Englishman's home is his castle,0.374150,an Englishman's home is his castle
+E153,A watched pot never boils,R012,low_real,real,fabricated,real,False,True,,,1.000000,a watched pot never boils
+E157,As thick as thieves,R025,low_real,real,real,fabricated,True,False,,,0.159292,there is no honor among thieves
+E158,Put the cart before the horse,R098,low_real,real,real,fabricated,True,False,,,0.253333,you can't put the shit back in the horse
+E166,The steady candle outlasts the sudden flame,N036,novel,fabricated,real,fabricated,False,True,,,0.142045,slow and steady wins the race
+E167,Children should be seen and not heard,R041,low_real,real,fabricated,real,False,True,,,1.000000,children should be seen and not heard
+E168,A change is as good as a rest,R002,low_real,real,fabricated,real,False,True,,,1.000000,a change is as good as a rest
+E176,Easy come easy go,R051,high_real,real,real,fabricated,True,False,,,0.142857,what go round come round
+E184,A place for everything and everything in its place,R008,low_real,real,real,fabricated,True,False,,,0.436709,there's a time and a place for everything
+E187,A borrowed lantern cannot light every road,N002,novel,fabricated,real,fabricated,False,True,,,0.137931,you cannot please everyone
+E194,Give a dog a bad name and hang him,R058,low_real,real,fabricated,real,False,True,,,1.000000,give a dog a bad name and hang him
+E196,Keep your powder dry,R071,high_real,real,real,fabricated,True,False,,,0.172727,"cobbler, keep to your last"
+E197,A locked gate also traps its keeper,N040,novel,fabricated,real,fabricated,False,True,,,0.119048,"finders, keepers"

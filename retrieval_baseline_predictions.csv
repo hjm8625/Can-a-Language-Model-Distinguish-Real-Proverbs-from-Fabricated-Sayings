@@ -1,0 +1,201 @@
+eval_id,prediction,max_similarity,nearest_wiktionary_proverb
+E001,real,1.000000,"if you can't stand the heat, get out of the kitchen"
+E002,fabricated,0.147727,you can't pour from an empty cup
+E003,fabricated,0.384106,absence makes the heart grow fonder
+E004,fabricated,0.088889,what's old is new again
+E005,fabricated,0.531250,beauty is only skin deep
+E006,fabricated,0.066667,don't cry over spilled milk
+E007,fabricated,0.392157,accidents will happen in the best regulated families
+E008,real,1.000000,a fool and his money are soon parted
+E009,real,1.000000,"if it ain't broke, don't fix it"
+E010,fabricated,0.142857,man is a wolf to man
+E011,fabricated,0.540741,an apple a day keeps the doctor away
+E012,fabricated,0.143678,no rose without a thorn
+E013,fabricated,0.423077,a friend in need is a friend indeed
+E014,fabricated,0.252252,out of the mouths of babes
+E015,fabricated,0.222930,"hair today, gone tomorrow"
+E016,fabricated,0.200000,the cowl does not make the monk
+E017,real,1.000000,curiosity killed the cat
+E018,fabricated,0.261905,eaten bread is soon forgotten
+E019,real,1.000000,better late than never
+E020,real,1.000000,a friend in need is a friend indeed
+E021,fabricated,0.163636,failure is the best teacher
+E022,real,1.000000,all that glitters is not gold
+E023,fabricated,0.277311,a drowning man will clutch at a straw
+E024,fabricated,0.333333,a change is as good as a rest
+E025,fabricated,0.142857,fine words butter no parsnips
+E026,fabricated,0.064935,any port in a storm
+E027,real,1.000000,discretion is the better part of valour
+E028,fabricated,0.672269,beauty is in the eye of the beholder
+E029,real,1.000000,a nod is as good as a wink
+E030,fabricated,0.111888,a hungry man is an angry man
+E031,real,1.000000,business before pleasure
+E032,fabricated,0.548387,curiosity killed the cat
+E033,real,1.000000,absence makes the heart grow fonder
+E034,real,1.000000,boys will be boys
+E035,fabricated,0.068493,any port in a storm
+E036,fabricated,0.304348,tomorrow never comes
+E037,real,1.000000,half a loaf is better than no bread
+E038,fabricated,0.103226,even a worm will turn
+E039,fabricated,0.134615,there's many a slip between the cup and the lip
+E040,fabricated,0.132653,"when one door closes, another opens"
+E041,fabricated,0.094937,still waters run deep
+E042,real,1.000000,great oaks from little acorns grow
+E043,real,1.000000,a stitch in time saves nine
+E044,fabricated,0.192308,business before pleasure
+E045,fabricated,0.141791,a promise is a promise
+E046,real,1.000000,every cloud has a silver lining
+E047,fabricated,0.251397,a bird in the hand is worth two in the bush
+E048,fabricated,0.562500,all's fair in love and war
+E049,real,1.000000,less is more
+E050,fabricated,0.482759,better safe than sorry
+E051,fabricated,0.481928,all work and no play makes Jack a dull boy
+E052,real,1.000000,practice makes perfect
+E053,fabricated,0.377778,actions speak louder than words
+E054,fabricated,0.385542,children should be seen and not heard
+E055,real,1.000000,crime doesn't pay
+E056,real,1.000000,a bird in the hand is worth two in the bush
+E057,fabricated,0.073864,a good deed is its own reward
+E058,fabricated,0.100000,no good deed goes unpunished
+E059,real,1.000000,all work and no play makes Jack a dull boy
+E060,fabricated,0.106509,a fair booty makes many a thief
+E061,fabricated,0.189474,cheats never prosper
+E062,real,1.000000,carpe diem
+E063,fabricated,0.194118,the longest pole knocks the persimmon
+E064,fabricated,0.073892,an apple a day keeps the doctor away
+E065,fabricated,0.315789,a watched pot never boils
+E066,real,1.000000,make hay while the sun shines
+E067,fabricated,0.414634,birds of a feather flock together
+E068,real,1.000000,an apple a day keeps the doctor away
+E069,real,1.000000,actions speak louder than words
+E070,fabricated,0.124352,the highest branch is not the safest roost
+E071,fabricated,0.368421,cleanliness is next to godliness
+E072,fabricated,0.141361,the second mouse gets the cheese
+E073,real,1.000000,"if the shoe fits, wear it"
+E074,fabricated,0.083333,the law is a ass
+E075,fabricated,0.087591,care killed a cat
+E076,fabricated,0.261682,"your face, your fate"
+E077,fabricated,0.278571,all that glisters is not gold
+E078,fabricated,0.333333,diamonds are a girl's best friend
+E079,real,1.000000,familiarity breeds contempt
+E080,fabricated,0.125000,bird in the hand
+E081,real,1.000000,necessity is the mother of invention
+E082,fabricated,0.230769,silence is golden
+E083,fabricated,0.392857,any port in a storm
+E084,fabricated,0.441860,a rolling stone gathers no moss
+E085,fabricated,0.260870,behind every great man there stands a woman
+E086,real,1.000000,birds of a feather flock together
+E087,real,1.000000,all's well that ends well
+E088,fabricated,0.061224,don't shit where you eat
+E089,fabricated,0.344828,"don't get mad, get even"
+E090,fabricated,0.121387,don't sweat the small stuff
+E091,real,1.000000,honesty is the best policy
+E092,real,1.000000,"more haste, less speed"
+E093,fabricated,0.285714,"your face, your fate"
+E094,fabricated,0.500000,a nod is as good as a wink
+E095,fabricated,0.118812,a creaking door hangs long on its hinges
+E096,fabricated,0.171875,don't get your meat where you get your bread
+E097,real,1.000000,beauty is only skin deep
+E098,fabricated,0.121019,love cannot be forced
+E099,fabricated,0.476744,better late than never
+E100,fabricated,0.289157,enough is as good as a feast
+E101,fabricated,0.169399,the tongue wounds more than a lance
+E102,real,1.000000,a leopard cannot change its spots
+E103,fabricated,0.690476,behind every great man is a great woman
+E104,fabricated,0.119048,every cloud
+E105,fabricated,0.076433,every miller draws water to his own mill
+E106,fabricated,0.117647,attack is the best form of defence
+E107,fabricated,0.147059,there's a time and place for everything
+E108,fabricated,0.084112,he who hesitates is lost
+E109,fabricated,0.076923,one swallow does not make a summer
+E110,fabricated,0.368421,a stitch in time saves nine
+E111,fabricated,0.116667,God helps them who help themselves
+E112,fabricated,0.464789,crime doesn't pay
+E113,fabricated,0.213592,bird in the hand
+E114,real,0.822222,don't count your chicks before they hatch
+E115,fabricated,0.145833,every stick has two ends
+E116,fabricated,0.151261,an old dog for a hard road
+E117,fabricated,0.313609,discretion is the better part of valour
+E118,fabricated,0.556701,a worry shared is a worry halved
+E119,fabricated,0.600000,a fool and his money are soon parted
+E120,real,1.000000,"an eye for an eye, a tooth for a tooth"
+E121,real,1.000000,"marry in haste, repent at leisure"
+E122,fabricated,0.304348,wrap it before you tap it
+E123,real,1.000000,a rolling stone gathers no moss
+E124,fabricated,0.193548,good fences make good neighbors
+E125,fabricated,0.107317,a leopard cannot change its spots
+E126,fabricated,0.200000,charity begins at home
+E127,real,1.000000,one good turn deserves another
+E128,fabricated,0.125000,money is the root of all evil
+E129,real,1.000000,every dog has its day
+E130,real,1.000000,one man's meat is another man's poison
+E131,fabricated,0.250000,misters before sisters
+E132,real,1.000000,cleanliness is next to godliness
+E133,fabricated,0.197080,out of the mouths of babes
+E134,fabricated,0.392857,blood is thicker than water
+E135,fabricated,0.177632,the burnt child fears the fire
+E136,fabricated,0.145695,you can't unring a bell
+E137,fabricated,0.082278,drunk words are sober thoughts
+E138,fabricated,0.109489,"grasp all, lose all"
+E139,fabricated,0.179104,a drowning man will clutch at a straw
+E140,fabricated,0.104762,"leaves of three, let it be"
+E141,fabricated,0.136842,well begun is half done
+E142,fabricated,0.119318,doctors make the worst patients
+E143,real,1.000000,all's fair in love and war
+E144,real,1.000000,"don't get mad, get even"
+E145,real,1.000000,"out of sight, out of mind"
+E146,fabricated,0.166667,barking dogs never bite
+E147,fabricated,0.538462,beggars can't be choosers
+E148,real,1.000000,an Englishman's home is his castle
+E149,real,1.000000,pride comes before a fall
+E150,real,1.000000,better safe than sorry
+E151,fabricated,0.374150,an Englishman's home is his castle
+E152,fabricated,0.318182,boys will be boys
+E153,real,1.000000,a watched pot never boils
+E154,real,1.000000,it never rains but it pours
+E155,real,1.000000,"once bitten, twice shy"
+E156,real,1.000000,one swallow doesn't make a summer
+E157,fabricated,0.159292,there is no honor among thieves
+E158,fabricated,0.253333,you can't put the shit back in the horse
+E159,fabricated,0.111111,care killed the cat
+E160,fabricated,0.148571,the first step is always the hardest
+E161,real,1.000000,never look a gift horse in the mouth
+E162,fabricated,0.164634,fine feathers make fine birds
+E163,real,1.000000,charity begins at home
+E164,fabricated,0.153409,a closed mouth gathers no feet
+E165,real,1.000000,no rest for the wicked
+E166,fabricated,0.142045,slow and steady wins the race
+E167,real,1.000000,children should be seen and not heard
+E168,real,1.000000,a change is as good as a rest
+E169,fabricated,0.129771,a twig in a bundle is unbreakable
+E170,fabricated,0.149701,idle hands make work for the devil
+E171,fabricated,0.158228,there's many a slip between the cup and the lip
+E172,real,1.000000,forewarned is forearmed
+E173,fabricated,0.299065,all's well that ends well
+E174,fabricated,0.219512,"your face, your fate"
+E175,fabricated,0.125926,care killed the cat
+E176,fabricated,0.142857,what go round come round
+E177,fabricated,0.208333,the hand that rocks the cradle rules the world
+E178,fabricated,0.127451,even a broken clock is right twice a day
+E179,fabricated,0.113990,a little learning is a dangerous thing
+E180,fabricated,0.435115,a leopard cannot change its spots
+E181,real,1.000000,great minds think alike
+E182,fabricated,0.244186,no smoke without fire
+E183,real,1.000000,any port in a storm
+E184,fabricated,0.436709,there's a time and a place for everything
+E185,real,1.000000,a problem shared is a problem halved
+E186,fabricated,0.294118,it's an ill wind
+E187,fabricated,0.137931,you cannot please everyone
+E188,fabricated,0.666667,it's an ill wind
+E189,fabricated,0.177570,old sins cast long shadows
+E190,fabricated,0.120805,union is strength
+E191,real,1.000000,beauty is in the eye of the beholder
+E192,fabricated,0.130208,you can't step in the same river twice
+E193,real,1.000000,blood is thicker than water
+E194,real,1.000000,give a dog a bad name and hang him
+E195,real,1.000000,he who laughs last laughs longest
+E196,fabricated,0.172727,"cobbler, keep to your last"
+E197,fabricated,0.119048,"finders, keepers"
+E198,real,1.000000,a penny saved is a penny earned
+E199,real,1.000000,beggars can't be choosers
+E200,fabricated,0.153409,the cowl does not make the monk

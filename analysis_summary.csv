@@ -1,0 +1,5 @@
+category,n,qwen_errors,qwen_error_rate,model_disagreements,disagreement_rate
+high_real,50,12,0.2400,12,0.2400
+low_real,50,8,0.1600,13,0.2600
+altered,50,15,0.3000,15,0.3000
+novel,50,12,0.2400,12,0.2400

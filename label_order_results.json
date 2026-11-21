@@ -1,0 +1,7 @@
+{
+  "sample_size": 40,
+  "changed_predictions": 2,
+  "agreement_count": 38,
+  "agreement_rate": 0.95,
+  "invalid_outputs": 0
+}
