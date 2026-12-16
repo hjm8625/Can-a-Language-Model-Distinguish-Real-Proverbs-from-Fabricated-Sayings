@@ -167,3 +167,7 @@ Yang, An, et al. 2024. Qwen2.5 Technical Report. arXiv preprint arXiv:2412.15115
 ## Course Project
 
 This project was conducted as part of the Natural Language Processing course at Hanyang University (HYU).
+
+## HW3 final experiments
+
+See [the HW3 experiment files and reproduction commands](hw3/README.md).

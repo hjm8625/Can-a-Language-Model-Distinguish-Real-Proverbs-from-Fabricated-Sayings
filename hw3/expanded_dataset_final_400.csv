@@ -1,0 +1,401 @@
+﻿item_id,text,category,cohort,verification_status,hw2_category,source_id,source_text,source_frequency_group_at_creation,source_frequency_group_expanded,wikipedia_search_totalhits,draft_author,dictionary_evidence_url,phrase_finder_url,review_id,gold_label
+R001,A bird in the hand is worth two in the bush,low_real,hw2,verified_real,low_real,,,,,24,,,,,real
+R002,A change is as good as a rest,low_real,hw2,verified_real,low_real,,,,,13,,,,,real
+R003,A fool and his money are soon parted,low_real,hw2,verified_real,low_real,,,,,6,,,,,real
+R004,A friend in need is a friend indeed,low_real,hw2,verified_real,low_real,,,,,16,,,,,real
+R005,A leopard cannot change its spots,low_real,hw2,verified_real,low_real,,,,,4,,,,,real
+R006,A nod is as good as a wink,low_real,hw2,verified_real,high_real,,,,,32,,,,,real
+R007,A penny saved is a penny earned,low_real,hw2,verified_real,low_real,,,,,13,,,,,real
+R008,A place for everything and everything in its place,low_real,hw2,verified_real,low_real,,,,,6,,,,,real
+R009,A problem shared is a problem halved,low_real,hw2,verified_real,low_real,,,,,3,,,,,real
+R010,A rolling stone gathers no moss,low_real,hw2,verified_real,low_real,,,,,18,,,,,real
+R011,A stitch in time saves nine,low_real,hw2,verified_real,low_real,,,,,17,,,,,real
+R012,A watched pot never boils,low_real,hw2,verified_real,low_real,,,,,5,,,,,real
+R013,Absence makes the heart grow fonder,low_real,hw2,verified_real,high_real,,,,,42,,,,,real
+R014,Accidents will happen,high_real,hw2,verified_real,high_real,,,,,179,,,,,real
+R015,Actions speak louder than words,high_real,hw2,verified_real,high_real,,,,,104,,,,,real
+R016,All that glitters is not gold,high_real,hw2,verified_real,high_real,,,,,128,,,,,real
+R017,All work and no play makes Jack a dull boy,high_real,hw2,verified_real,high_real,,,,,104,,,,,real
+R018,All's fair in love and war,high_real,hw2,verified_real,high_real,,,,,64,,,,,real
+R019,All's well that ends well,high_real,hw2,verified_real,high_real,,,,,603,,,,,real
+R020,An apple a day keeps the doctor away,low_real,hw2,verified_real,low_real,,,,,9,,,,,real
+R021,An Englishman's home is his castle,low_real,hw2,verified_real,low_real,,,,,16,,,,,real
+R022,"An eye for an eye, a tooth for a tooth",low_real,hw2,verified_real,low_real,,,,,25,,,,,real
+R023,An ill wind,high_real,hw2,verified_real,high_real,,,,,160,,,,,real
+R024,Any port in a storm,low_real,hw2,verified_real,high_real,,,,,39,,,,,real
+R025,As thick as thieves,low_real,hw2,verified_real,low_real,,,,,11,,,,,real
+R026,Beat swords into ploughshares,low_real,hw2,verified_real,low_real,,,,,5,,,,,real
+R027,Beauty is in the eye of the beholder,low_real,hw2,verified_real,high_real,,,,,34,,,,,real
+R028,Beauty is only skin deep,low_real,hw2,verified_real,high_real,,,,,55,,,,,real
+R029,Beggars can't be choosers,low_real,hw2,verified_real,low_real,,,,,25,,,,,real
+R030,Behind every great man there's a great woman,low_real,hw2,verified_real,low_real,,,,,0,,,,,real
+R031,Better late than never,high_real,hw2,verified_real,high_real,,,,,723,,,,,real
+R032,Better safe than sorry,low_real,hw2,verified_real,high_real,,,,,53,,,,,real
+R033,Between two stools,high_real,hw2,verified_real,high_real,,,,,66,,,,,real
+R034,Birds of a feather flock together,low_real,hw2,verified_real,high_real,,,,,51,,,,,real
+R035,Bite the hand that feeds you,low_real,hw2,verified_real,low_real,,,,,26,,,,,real
+R036,Blood is thicker than water,high_real,hw2,verified_real,high_real,,,,,147,,,,,real
+R037,Boys will be boys,high_real,hw2,verified_real,high_real,,,,,558,,,,,real
+R038,Business before pleasure,low_real,hw2,verified_real,low_real,,,,,26,,,,,real
+R039,Carpe diem,high_real,hw2,verified_real,high_real,,,,,1115,,,,,real
+R040,Charity begins at home,high_real,hw2,verified_real,high_real,,,,,113,,,,,real
+R041,Children should be seen and not heard,low_real,hw2,verified_real,low_real,,,,,8,,,,,real
+R042,Cleanliness is next to godliness,low_real,hw2,verified_real,low_real,,,,,19,,,,,real
+R043,Clutch at straws,low_real,hw2,verified_real,low_real,,,,,0,,,,,real
+R044,Crime doesn't pay,high_real,hw2,verified_real,high_real,,,,,72,,,,,real
+R045,Cry wolf,high_real,hw2,verified_real,high_real,,,,,611,,,,,real
+R046,Curiosity killed the cat,high_real,hw2,verified_real,high_real,,,,,125,,,,,real
+R047,Cut off your nose to spite your face,low_real,hw2,verified_real,low_real,,,,,4,,,,,real
+R048,Discretion is the better part of valour,low_real,hw2,verified_real,low_real,,,,,3,,,,,real
+R049,Don't count your chickens before they hatch,low_real,hw2,verified_real,low_real,,,,,10,,,,,real
+R050,"Don't get mad, get even",high_real,hw2,verified_real,high_real,,,,,57,,,,,real
+R051,Easy come easy go,high_real,hw2,verified_real,high_real,,,,,975,,,,,real
+R052,Enough is enough,high_real,hw2,verified_real,high_real,,,,,1444,,,,,real
+R053,Every cloud has a silver lining,low_real,hw2,verified_real,high_real,,,,,34,,,,,real
+R054,Every dog has its day,high_real,hw2,verified_real,high_real,,,,,101,,,,,real
+R055,Familiarity breeds contempt,low_real,hw2,verified_real,low_real,,,,,18,,,,,real
+R056,Fight fire with fire,high_real,hw2,verified_real,high_real,,,,,187,,,,,real
+R057,Forewarned is forearmed,low_real,hw2,verified_real,low_real,,,,,23,,,,,real
+R058,Give a dog a bad name and hang him,low_real,hw2,verified_real,low_real,,,,,5,,,,,real
+R059,Glass half full,high_real,hw2,verified_real,high_real,,,,,156,,,,,real
+R060,Great minds think alike,low_real,hw2,verified_real,low_real,,,,,14,,,,,real
+R061,Great oaks from little acorns grow,low_real,hw2,verified_real,low_real,,,,,6,,,,,real
+R062,Half a loaf is better than no bread,low_real,hw2,verified_real,low_real,,,,,9,,,,,real
+R063,He who laughs last laughs longest,low_real,hw2,verified_real,low_real,,,,,3,,,,,real
+R064,Honesty is the best policy,high_real,hw2,verified_real,high_real,,,,,79,,,,,real
+R065,"If it ain't broke, don't fix it",high_real,hw2,verified_real,high_real,,,,,57,,,,,real
+R066,"If the shoe fits, wear it",low_real,hw2,verified_real,low_real,,,,,12,,,,,real
+R067,"If you can't stand the heat, get out of the kitchen",low_real,hw2,verified_real,low_real,,,,,4,,,,,real
+R068,It never rains but it pours,low_real,hw2,verified_real,low_real,,,,,10,,,,,real
+R069,Jack of all trades,high_real,hw2,verified_real,high_real,,,,,973,,,,,real
+R070,Jam tomorrow,low_real,hw2,verified_real,high_real,,,,,36,,,,,real
+R071,Keep your powder dry,high_real,hw2,verified_real,high_real,,,,,62,,,,,real
+R072,Knickers in a twist,low_real,hw2,verified_real,low_real,,,,,20,,,,,real
+R073,Know on which side your bread is buttered,low_real,hw2,verified_real,low_real,,,,,0,,,,,real
+R074,Less is more,high_real,hw2,verified_real,high_real,,,,,824,,,,,real
+R075,Let bygones be bygones,high_real,hw2,verified_real,high_real,,,,,79,,,,,real
+R076,Let sleeping dogs lie,high_real,hw2,verified_real,high_real,,,,,90,,,,,real
+R077,Let the cat out of the bag,low_real,hw2,verified_real,high_real,,,,,40,,,,,real
+R078,Look before you leap,high_real,hw2,verified_real,high_real,,,,,95,,,,,real
+R079,Make hay while the sun shines,low_real,hw2,verified_real,low_real,,,,,21,,,,,real
+R080,Man's best friend,high_real,hw2,verified_real,high_real,,,,,662,,,,,real
+R081,Many a true word is spoken in jest,low_real,hw2,verified_real,low_real,,,,,5,,,,,real
+R082,"Marry in haste, repent at leisure",low_real,hw2,verified_real,low_real,,,,,3,,,,,real
+R083,Mend fences,high_real,hw2,verified_real,high_real,,,,,255,,,,,real
+R084,"More haste, less speed",low_real,hw2,verified_real,low_real,,,,,16,,,,,real
+R085,Murphy's Law,high_real,hw2,verified_real,high_real,,,,,1032,,,,,real
+R086,Necessity is the mother of invention,low_real,hw2,verified_real,high_real,,,,,44,,,,,real
+R087,Never look a gift horse in the mouth,low_real,hw2,verified_real,low_real,,,,,5,,,,,real
+R088,No rest for the wicked,high_real,hw2,verified_real,high_real,,,,,411,,,,,real
+R089,"Once bitten, twice shy",high_real,hw2,verified_real,high_real,,,,,101,,,,,real
+R090,One good turn deserves another,low_real,hw2,verified_real,low_real,,,,,32,,,,,real
+R091,One man's meat is another man's poison,low_real,hw2,verified_real,low_real,,,,,7,,,,,real
+R092,One swallow doesn't make a summer,low_real,hw2,verified_real,low_real,,,,,5,,,,,real
+R093,"Out of sight, out of mind",high_real,hw2,verified_real,high_real,,,,,214,,,,,real
+R094,Out of the frying pan into the fire,low_real,hw2,verified_real,high_real,,,,,39,,,,,real
+R095,Pearls before swine,high_real,hw2,verified_real,high_real,,,,,253,,,,,real
+R096,Practice makes perfect,high_real,hw2,verified_real,high_real,,,,,239,,,,,real
+R097,Pride comes before a fall,low_real,hw2,verified_real,low_real,,,,,18,,,,,real
+R098,Put the cart before the horse,low_real,hw2,verified_real,low_real,,,,,15,,,,,real
+R099,Put your best foot forward,low_real,hw2,verified_real,low_real,,,,,13,,,,,real
+R100,Rob Peter to pay Paul,low_real,hw2,verified_real,low_real,,,,,7,,,,,real
+A001,A glance is as good as a nod,altered,hw2,hw2_label_web_screen_reviewed,altered,R006,A nod is as good as a wink,high,low_real,,,,,,fabricated
+A002,Absence makes the memory grow sharper,altered,hw2,hw2_label_web_screen_reviewed,altered,R013,Absence makes the heart grow fonder,high,low_real,,,,,,fabricated
+A003,Accidents never wait,altered,hw2,hw2_label_web_screen_reviewed,altered,R014,Accidents will happen,high,high_real,,,,,,fabricated
+A004,Actions travel farther than words,altered,hw2,hw2_label_web_screen_reviewed,altered,R015,Actions speak louder than words,high,high_real,,,,,,fabricated
+A005,All that sparkles is not treasure,altered,hw2,hw2_label_web_screen_reviewed,altered,R016,All that glitters is not gold,high,high_real,,,,,,fabricated
+A006,All work and no rest makes Jack a weary boy,altered,hw2,hw2_label_web_screen_reviewed,altered,R017,All work and no play makes Jack a dull boy,high,high_real,,,,,,fabricated
+A007,All's calm in love and war,altered,hw2,hw2_label_web_screen_reviewed,altered,R018,All's fair in love and war,high,high_real,,,,,,fabricated
+A008,All's clear that begins well,altered,hw2,hw2_label_web_screen_reviewed,altered,R019,All's well that ends well,high,high_real,,,,,,fabricated
+A009,An ill wind carries no warning,altered,hw2,hw2_label_web_screen_reviewed,altered,R023,An ill wind,high,high_real,,,,,,fabricated
+A010,Any awning will do when the hail comes down,altered,hw2,revised_web_screen_gpt_self_review,altered,R024,Any port in a storm,high,low_real,,OpenAI Codex,,,,fabricated
+A011,Beauty is in the patience of the beholder,altered,hw2,revised_web_screen_gpt_self_review,altered,R027,Beauty is in the eye of the beholder,high,low_real,,OpenAI Codex,,,,fabricated
+A012,Beauty is only fashion deep,altered,hw2,hw2_label_web_screen_reviewed,altered,R028,Beauty is only skin deep,high,low_real,,,,,,fabricated
+A013,Better a late repair than another night in the rain,altered,hw2,revised_web_screen_gpt_self_review,altered,R031,Better late than never,high,high_real,,OpenAI Codex,,,,fabricated
+A014,Better quiet than sorry,altered,hw2,targeted_web_screen_retained,altered,R032,Better safe than sorry,high,low_real,,,,,,fabricated
+A015,Between two ladders the painter loses his footing,altered,hw2,revised_web_screen_gpt_self_review,altered,R033,Between two stools,high,high_real,,OpenAI Codex,,,,fabricated
+A016,Birds of a color fly together,altered,hw2,hw2_label_web_screen_reviewed,altered,R034,Birds of a feather flock together,high,low_real,,,,,,fabricated
+A017,Blood is thicker than the ink on a receipt,altered,hw2,revised_web_screen_gpt_self_review,altered,R036,Blood is thicker than water,high,high_real,,OpenAI Codex,,,,fabricated
+A018,"Locksmiths will be locksmiths, even at their own door",altered,hw2,revised_web_screen_gpt_self_review,altered,R037,Boys will be boys,high,high_real,,OpenAI Codex,,,,fabricated
+A019,Seize the hour before the bells begin,altered,hw2,revised_web_screen_gpt_self_review,altered,R039,Carpe diem,high,high_real,,OpenAI Codex,,,,fabricated
+A020,Charity ends at the doorstep,altered,hw2,hw2_label_web_screen_reviewed,altered,R040,Charity begins at home,high,high_real,,,,,,fabricated
+A021,Patience doesn't pay,altered,hw2,hw2_label_web_screen_reviewed,altered,R044,Crime doesn't pay,high,high_real,,,,,,fabricated
+A022,Cry fox at every rustle and the dogs will stop listening,altered,hw2,revised_web_screen_gpt_self_review,altered,R045,Cry wolf,high,high_real,,OpenAI Codex,,,,fabricated
+A023,Curiosity startled the cat,altered,hw2,hw2_label_web_screen_reviewed,altered,R046,Curiosity killed the cat,high,high_real,,,,,,fabricated
+A024,"Don't get sad, get ready",altered,hw2,hw2_label_web_screen_reviewed,altered,R050,"Don't get mad, get even",high,high_real,,,,,,fabricated
+A025,"Easy borrowed, hard returned",altered,hw2,revised_web_screen_gpt_self_review,altered,R051,Easy come easy go,high,high_real,,OpenAI Codex,,,,fabricated
+A026,A book on the desk is worth two on the shelf,altered,hw2,hw2_label_web_screen_reviewed,altered,R001,A bird in the hand is worth two in the bush,low,low_real,,,,,,fabricated
+A027,A pause is as good as a journey,altered,hw2,hw2_label_web_screen_reviewed,altered,R002,A change is as good as a rest,low,low_real,,,,,,fabricated
+A028,A fool and his secrets are soon parted,altered,hw2,hw2_label_web_screen_reviewed,altered,R003,A fool and his money are soon parted,low,low_real,,,,,,fabricated
+A029,A neighbour with a ladder is a neighbour indeed,altered,hw2,revised_web_screen_gpt_self_review,altered,R004,A friend in need is a friend indeed,low,low_real,,OpenAI Codex,,,,fabricated
+A030,A leopard cannot hide its shadow,altered,hw2,hw2_label_web_screen_reviewed,altered,R005,A leopard cannot change its spots,low,low_real,,,,,,fabricated
+A031,A coin saved is a coin forgotten,altered,hw2,hw2_label_web_screen_reviewed,altered,R007,A penny saved is a penny earned,low,low_real,,,,,,fabricated
+A032,A tool for every task and every task in its drawer,altered,hw2,hw2_label_web_screen_reviewed,altered,R008,A place for everything and everything in its place,low,low_real,,,,,,fabricated
+A033,A burden shared is a burden carried twice,altered,hw2,revised_web_screen_gpt_self_review,altered,R009,A problem shared is a problem halved,low,low_real,,OpenAI Codex,,,,fabricated
+A034,A resting stone gathers no stories,altered,hw2,hw2_label_web_screen_reviewed,altered,R010,A rolling stone gathers no moss,low,low_real,,,,,,fabricated
+A035,A stitch at dawn saves time,altered,hw2,hw2_label_web_screen_reviewed,altered,R011,A stitch in time saves nine,low,low_real,,,,,,fabricated
+A036,A watched clock never slows,altered,hw2,hw2_label_web_screen_reviewed,altered,R012,A watched pot never boils,low,low_real,,,,,,fabricated
+A037,A lemon a day keeps the doctor awake,altered,hw2,hw2_label_web_screen_reviewed,altered,R020,An apple a day keeps the doctor away,low,low_real,,,,,,fabricated
+A038,An Englishman's garden is his kingdom,altered,hw2,hw2_label_web_screen_reviewed,altered,R021,An Englishman's home is his castle,low,low_real,,,,,,fabricated
+A039,"A hand for a hand, a favor for a favor",altered,hw2,hw2_label_web_screen_reviewed,altered,R022,"An eye for an eye, a tooth for a tooth",low,low_real,,,,,,fabricated
+A040,As close as shadows,altered,hw2,hw2_label_web_screen_reviewed,altered,R025,As thick as thieves,low,low_real,,,,,,fabricated
+A041,Beat shields into ploughshares,altered,hw2,hw2_label_web_screen_reviewed,altered,R026,Beat swords into ploughshares,low,low_real,,,,,,fabricated
+A042,Beggars can't be advisers,altered,hw2,hw2_label_web_screen_reviewed,altered,R029,Beggars can't be choosers,low,low_real,,,,,,fabricated
+A043,Behind every quiet leader stands a patient team,altered,hw2,hw2_label_web_screen_reviewed,altered,R030,Behind every great man there's a great woman,low,low_real,,,,,,fabricated
+A044,Feed the hand that follows you,altered,hw2,hw2_label_web_screen_reviewed,altered,R035,Bite the hand that feeds you,low,low_real,,,,,,fabricated
+A045,Study before leisure,altered,hw2,hw2_label_web_screen_reviewed,altered,R038,Business before pleasure,low,low_real,,,,,,fabricated
+A046,Parents should be seen and not interrupted,altered,hw2,hw2_label_web_screen_reviewed,altered,R041,Children should be seen and not heard,low,low_real,,,,,,fabricated
+A047,Dry socks are next to godliness,altered,hw2,revised_web_screen_gpt_self_review,altered,R042,Cleanliness is next to godliness,low,low_real,,OpenAI Codex,,,,fabricated
+A048,Clutch at branches,altered,hw2,hw2_label_web_screen_reviewed,altered,R043,Clutch at straws,low,low_real,,,,,,fabricated
+A049,Warm your ears to spite your face,altered,hw2,hw2_label_web_screen_reviewed,altered,R047,Cut off your nose to spite your face,low,low_real,,,,,,fabricated
+A050,Caution is the louder part of courage,altered,hw2,hw2_label_web_screen_reviewed,altered,R048,Discretion is the better part of valour,low,low_real,,,,,,fabricated
+N001,Quiet hands finish delicate work,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N002,A borrowed lantern cannot light every road,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N003,The patient key opens the stubborn lock,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N004,Storms reveal which roots hold firm,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N005,A full cup leaves no room for learning,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N006,Small hinges remember every heavy door,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N007,The longest shadow follows the lowest sun,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N008,A polished bell can still ring hollow,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N009,Tomorrow's bridge needs today's first stone,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N010,An empty net teaches the careful fisher,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N011,Warm words cannot mend a frozen promise,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N012,A narrow path rewards attentive feet,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N013,Dust settles fastest in an unused room,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N014,The loudest clock does not lengthen the day,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N015,A borrowed map cannot choose your destination,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N016,Deep wells are filled by quiet rain,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N017,The careless spark chooses no roof,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N018,Good soil does not hurry the seed,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N019,A closed window cannot judge the weather,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N020,A rushed repair leaves a note for the next mechanic,novel,hw2,revised_web_screen_gpt_self_review,novel,,,,,,OpenAI Codex,,,,fabricated
+N021,The strongest thread is useless without a knot,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N022,A calm harbor still remembers the storm,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N023,One clear question opens many locked doors,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N024,Fresh paint cannot strengthen rotten wood,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N025,A generous table needs more than plates,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N026,The smallest crack invites the widest frost,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N027,A distant drum keeps its mistakes hidden,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N028,Heavy fruit bends the patient branch,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N029,No compass helps the unwilling traveler,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N030,The first footprint gives courage to the second,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N031,A silent wheel may still lose its way,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N032,Bright feathers do not guide a bird home,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N033,The careful listener gathers what noise scatters,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N034,Thin ice remembers every careless step,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N035,A borrowed voice cannot carry your truth,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N036,The steady candle outlasts the sudden flame,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N037,Loose words build tight cages,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N038,A crowded shelf can hide an empty mind,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N039,The river teaches stones by returning,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N040,A locked gate also traps its keeper,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N041,Soft soil records the heaviest steps,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N042,A clear mirror cannot choose your face,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N043,The unfinished ladder reaches no roof,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N044,Old ropes distrust new knots,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N045,A quick harvest leaves hungry soil,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N046,Even a small anchor needs solid ground,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N047,The open hand carries less fear,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N048,A bright sign cannot shorten a dark road,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N049,Careful feet make narrow bridges wider,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+N050,The last ember remembers the first fire,novel,hw2,hw2_label_web_screen_reviewed,novel,,,,,,,,,,fabricated
+RC012,A miss is as good as a mile,low_real,expansion,dictionary_evidence_reviewed,,,,,,5,,https://www.collinsdictionary.com/us/dictionary/english/a-miss-is-as-good-as-a-mile,https://www.phrases.org.uk/meanings/a-miss-is-as-good-as-a-mile.html,V056,real
+RC013,A new broom sweeps clean,low_real,expansion,dictionary_evidence_reviewed,,,,,,3,,https://dictionary.cambridge.org/dictionary/english/new-broom-sweeps-clean,https://www.phrases.org.uk/meanings/proverbs.html,V168,real
+RC022,Better the devil you know than the devil you don't,low_real,expansion,dictionary_evidence_reviewed,,,,,,3,,https://dictionary.cambridge.org/dictionary/english/better-the-devil-you-know-than-the-devil-you-don-t,https://www.phrases.org.uk/meanings/proverbs.html,V008,real
+RC030,"Cold hands, warm heart",low_real,expansion,dictionary_evidence_reviewed,,,,,,36,,https://dictionary.cambridge.org/dictionary/english/cold-hands-warm-heart,https://www.phrases.org.uk/meanings/proverbs.html,V020,real
+RC031,Count your blessings,high_real,expansion,dictionary_evidence_reviewed,,,,,,283,,https://dictionary.cambridge.org/dictionary/english/count-blessings,https://www.phrases.org.uk/meanings/proverbs.html,V102,real
+RC032,Cut your coat according to your cloth,low_real,expansion,dictionary_evidence_reviewed,,,,,,2,,https://www.collinsdictionary.com/dictionary/english/cut-your-coat-according-to-your-cloth,https://www.phrases.org.uk/meanings/cut-your-coat-to-suit-your-cloth.html,V029,real
+RC033,Dead men tell no tales,high_real,expansion,dictionary_evidence_reviewed,,,,,,399,,https://dictionary.cambridge.org/us/dictionary/english/dead-men-tell-no-tales,https://www.phrases.org.uk/meanings/proverbs.html,V198,real
+RC034,Different strokes for different folks,low_real,expansion,dictionary_evidence_reviewed,,,,,,27,,https://www.collinsdictionary.com/dictionary/english/different-strokes-for-different-folks,https://www.phrases.org.uk/meanings/different-strokes-for-different-folks.html,V184,real
+RC042,"Early to bed and early to rise makes a man healthy, wealthy and wise",low_real,expansion,dictionary_evidence_reviewed,,,,,,7,,https://dictionary.cambridge.org/dictionary/english/early-to-bed-and-early-to-rise-makes-a-man-healthy-wealthy-and-wise,https://www.phrases.org.uk/meanings/proverbs.html,V185,real
+RC043,Easier said than done,high_real,expansion,dictionary_evidence_reviewed,,,,,,359,,https://dictionary.cambridge.org/dictionary/english/easier-said-than-done,https://www.phrases.org.uk/bulletin_board/19/messages/791.html,V123,real
+RC046,Every man for himself,high_real,expansion,dictionary_evidence_reviewed,,,,,,280,,https://dictionary.cambridge.org/dictionary/english/every-man-for-himself,https://www.phrases.org.uk/meanings/proverbs.html,V043,real
+RC047,Every picture tells a story,high_real,expansion,dictionary_evidence_reviewed,,,,,,219,,https://dictionary.cambridge.org/dictionary/english/every-picture-tells-a-story,https://www.phrases.org.uk/meanings/proverbs.html,V153,real
+RC050,"Finders keepers, losers weepers",low_real,expansion,dictionary_evidence_reviewed,,,,,,21,,https://dictionary.cambridge.org/dictionary/english/finders-keepers-losers-weepers,https://www.phrases.org.uk/meanings/proverbs.html,V033,real
+RC051,"First come, first served",high_real,expansion,dictionary_evidence_reviewed,,,,,,813,,https://dictionary.cambridge.org/dictionary/english/first-come-first-served,https://www.phrases.org.uk/meanings/proverbs.html,V007,real
+RC052,First things first,high_real,expansion,dictionary_evidence_reviewed,,,,,,292,,https://www.collinsdictionary.com/dictionary/english/first-things-first,https://www.phrases.org.uk/meanings/proverbs.html,V069,real
+RC054,Fools rush in where angels fear to tread,high_real,expansion,dictionary_evidence_reviewed,,,,,,66,,https://www.collinsdictionary.com/dictionary/english/fools-rush-in-where-angels-fear-to-tread,https://www.phrases.org.uk/meanings/fools-rush-in-where-angels-fear-to-tread.html,V022,real
+RC060,He who pays the piper calls the tune,low_real,expansion,dictionary_evidence_reviewed,,,,,,8,,https://dictionary.cambridge.org/dictionary/english/he-who-pays-the-piper-calls-the-tune,https://www.phrases.org.uk/meanings/proverbs.html,V059,real
+RC063,Hope springs eternal,high_real,expansion,dictionary_evidence_reviewed,,,,,,124,,https://dictionary.cambridge.org/dictionary/english/hope-springs-eternal,https://www.phrases.org.uk/meanings/proverbs.html,V143,real
+RC064,Horses for courses,low_real,expansion,dictionary_evidence_reviewed,,,,,,49,,https://dictionary.cambridge.org/dictionary/english/horses-for-courses,https://www.phrases.org.uk/meanings/proverbs.html,V087,real
+RC066,"If at first you don't succeed, try, try again",high_real,expansion,dictionary_evidence_reviewed,,,,,,107,,https://dictionary.cambridge.org/dictionary/english/if-at-first-you-don-t-succeed-try-try-again,https://www.phrases.org.uk/bulletin_board/5/messages/276.html,V068,real
+RC069,"If you can't beat them, join them",low_real,expansion,dictionary_evidence_reviewed,,,,,,19,,https://www.collinsdictionary.com/dictionary/english/if-you-cant-beat-them-join-them,https://www.phrases.org.uk/bulletin_board/61/messages/946.html,V148,real
+RC070,Ignorance is bliss,high_real,expansion,dictionary_evidence_reviewed,,,,,,220,,https://dictionary.cambridge.org/dictionary/english/ignorance-is-bliss,https://www.phrases.org.uk/meanings/proverbs.html,V120,real
+RC073,It takes two to tango,high_real,expansion,dictionary_evidence_reviewed,,,,,,117,,https://dictionary.cambridge.org/dictionary/english/it-takes-two-to-tango,https://www.phrases.org.uk/meanings/proverbs.html,V188,real
+RC079,Live and let live,high_real,expansion,dictionary_evidence_reviewed,,,,,,428,,https://dictionary.cambridge.org/dictionary/english/live-and-let-live,https://www.phrases.org.uk/meanings/proverbs.html,V183,real
+RC081,"Love me, love my dog",low_real,expansion,dictionary_evidence_reviewed,,,,,,30,,https://dictionary.cambridge.org/us/dictionary/english/love-me-love-my-dog,,V157,real
+RC082,Make the best of a bad job,low_real,expansion,dictionary_evidence_reviewed,,,,,,8,,https://www.collinsdictionary.com/dictionary/english/make-the-best-of-a-bad-job,https://www.phrases.org.uk/meanings/make-the-best-of-a-bad-job.html,V137,real
+RC083,Misery loves company,high_real,expansion,dictionary_evidence_reviewed,,,,,,208,,https://dictionary.cambridge.org/dictionary/english/misery-loves-company,https://www.phrases.org.uk/meanings/proverbs.html,V191,real
+RC084,Money doesn't grow on trees,low_real,expansion,dictionary_evidence_reviewed,,,,,,9,,https://dictionary.cambridge.org/dictionary/english/money-doesn-t-grow-on-trees,https://www.phrases.org.uk/meanings/proverbs.html,V097,real
+RC085,Money talks,high_real,expansion,dictionary_evidence_reviewed,,,,,,803,,https://dictionary.cambridge.org/dictionary/english/money-talks,https://www.phrases.org.uk/meanings/proverbs.html,V199,real
+RC088,No news is good news,high_real,expansion,dictionary_evidence_reviewed,,,,,,75,,https://dictionary.cambridge.org/dictionary/english/no-news-is-good-news,https://www.phrases.org.uk/meanings/proverbs.html,V103,real
+RC091,"Nothing ventured, nothing gained",low_real,expansion,dictionary_evidence_reviewed,,,,,,39,,https://dictionary.cambridge.org/dictionary/english/nothing-ventured-nothing-gained,https://www.phrases.org.uk/meanings/nothing-ventured-nothing-gained.html,V019,real
+RC095,Patience is a virtue,high_real,expansion,dictionary_evidence_reviewed,,,,,,66,,https://www.collinsdictionary.com/dictionary/english/patience-is-a-virtue,https://www.phrases.org.uk/meanings/proverbs.html,V150,real
+RC097,Put your money where your mouth is,high_real,expansion,dictionary_evidence_reviewed,,,,,,104,,https://www.collinsdictionary.com/dictionary/english/put-your-money-where-your-mouth-is,https://www.phrases.org.uk/phrase-thesaurus/funds,V039,real
+RC098,Rome wasn't built in a day,high_real,expansion,dictionary_evidence_reviewed,,,,,,64,,https://dictionary.cambridge.org/dictionary/english/rome-wasn-t-built-in-a-day,https://www.phrases.org.uk/meanings/rome-wasnt-built-in-a-day.html,V086,real
+RC099,Silence is golden,high_real,expansion,dictionary_evidence_reviewed,,,,,,242,,https://dictionary.cambridge.org/dictionary/english/silence-is-golden,https://www.phrases.org.uk/meanings/silence-is-golden.html,V113,real
+RC102,Spare the rod and spoil the child,low_real,expansion,dictionary_evidence_reviewed,,,,,,18,,https://dictionary.cambridge.org/dictionary/english/spare-the-rod-and-spoil-the-child,https://www.phrases.org.uk/meanings/spare-the-rod-and-spoil-the-child.html,V193,real
+RC103,Still waters run deep,high_real,expansion,dictionary_evidence_reviewed,,,,,,116,,https://dictionary.cambridge.org/dictionary/english/still-waters-run-deep,https://www.phrases.org.uk/meanings/proverbs.html,V034,real
+RC104,Strike while the iron is hot,low_real,expansion,dictionary_evidence_reviewed,,,,,,23,,https://dictionary.cambridge.org/dictionary/english/strike-while-the-iron-is-hot,https://www.phrases.org.uk/meanings/strike-while-the-iron-is-hot.html,V031,real
+RC106,"The bigger they are, the harder they fall",low_real,expansion,dictionary_evidence_reviewed,,,,,,16,,https://dictionary.cambridge.org/dictionary/english/bigger-they-are-the-harder-they-fall,https://www.phrases.org.uk/meanings/proverbs.html,V062,real
+RC107,The customer is always right,high_real,expansion,dictionary_evidence_reviewed,,,,,,60,,https://dictionary.cambridge.org/us/dictionary/english/customer-is-always-right,https://www.phrases.org.uk/meanings/the-customer-is-always-right.html,V163,real
+RC108,The darkest hour is just before the dawn,low_real,expansion,dictionary_evidence_reviewed,,,,,,7,,https://dictionary.cambridge.org/dictionary/english/darkest-hour-is-just-before-the-dawn,https://www.phrases.org.uk/meanings/darkest-hour-is-just-before-the-dawn.html,V167,real
+RC110,The early bird catches the worm,low_real,expansion,dictionary_evidence_reviewed,,,,,,35,,https://dictionary.cambridge.org/dictionary/english/early-bird-catches-the-worm,https://www.phrases.org.uk/meanings/127000.html,V132,real
+RC111,The end justifies the means,high_real,expansion,dictionary_evidence_reviewed,,,,,,72,,https://dictionary.cambridge.org/dictionary/english/end-justifies-the-means,https://www.phrases.org.uk/meanings/proverbs.html,V023,real
+RC112,The grass is always greener on the other side,low_real,expansion,dictionary_evidence_reviewed,,,,,,14,,https://dictionary.cambridge.org/dictionary/english/grass-is-always-greener-on-the-other-side,https://www.phrases.org.uk/meanings/proverbs.html,V055,real
+RC113,The pen is mightier than the sword,high_real,expansion,dictionary_evidence_reviewed,,,,,,68,,https://dictionary.cambridge.org/dictionary/english/pen-is-mightier-than-the-sword,https://www.phrases.org.uk/meanings/the-pen-is-mightier-than-the-sword.html,V010,real
+RC114,The proof of the pudding is in the eating,low_real,expansion,dictionary_evidence_reviewed,,,,,,14,,https://dictionary.cambridge.org/dictionary/english/proof-of-the-pudding-is-in-the-eating,https://www.phrases.org.uk/meanings/proverbs.html,V017,real
+RC115,The squeaky wheel gets the grease,low_real,expansion,dictionary_evidence_reviewed,,,,,,8,,https://dictionary.cambridge.org/dictionary/english/squeaky-wheel-gets-the-grease,https://www.phrases.org.uk/meanings/proverbs.html,V076,real
+RC116,There are plenty of fish in the sea,low_real,expansion,dictionary_evidence_reviewed,,,,,,4,,https://dictionary.cambridge.org/dictionary/english/there-are-plenty-of-fish-in-the-sea,https://www.phrases.org.uk/meanings/there-are-plenty-more-fish-in-the-sea,V027,real
+RC118,There's a time and a place for everything,low_real,expansion,dictionary_evidence_reviewed,,,,,,4,,https://dictionary.cambridge.org/dictionary/english/there-s-a-time-and-a-place-for-everything,https://www.phrases.org.uk/meanings/proverbs.html,V114,real
+RC119,There's no accounting for taste,low_real,expansion,dictionary_evidence_reviewed,,,,,,7,,https://dictionary.cambridge.org/dictionary/english/there-s-no-accounting-for-taste,https://www.phrases.org.uk/phrase-thesaurus/accounting,V144,real
+RC121,There's no such thing as a free lunch,low_real,expansion,dictionary_evidence_reviewed,,,,,,9,,https://dictionary.cambridge.org/dictionary/english/there-s-no-such-thing-as-a-free-lunch,https://www.phrases.org.uk/meanings/tanstaafl.html,V176,real
+RC122,Time and tide wait for no man,low_real,expansion,dictionary_evidence_reviewed,,,,,,11,,https://dictionary.cambridge.org/dictionary/english/time-and-tide-wait-for-no-man,https://www.phrases.org.uk/meanings/time-and-tide-wait-for-no-one.html,V100,real
+RC123,Time flies,high_real,expansion,dictionary_evidence_reviewed,,,,,,839,,https://dictionary.cambridge.org/dictionary/english/time-flies,https://www.phrases.org.uk/meanings/proverbs.html,V046,real
+RC125,Too many cooks spoil the broth,low_real,expansion,dictionary_evidence_reviewed,,,,,,31,,https://dictionary.cambridge.org/dictionary/english/too-many-cooks-spoil-the-broth,https://www.phrases.org.uk/meanings/too-many-cooks-spoil-the-broth.html,V129,real
+RC126,Truth is stranger than fiction,high_real,expansion,dictionary_evidence_reviewed,,,,,,70,,https://dictionary.cambridge.org/dictionary/english/truth-is-stranger-than-fiction,https://www.phrases.org.uk/meanings/truth-is-stranger-than-fiction.html,V079,real
+RC128,Two wrongs don't make a right,high_real,expansion,dictionary_evidence_reviewed,,,,,,57,,https://dictionary.cambridge.org/dictionary/english/two-wrongs-don-t-make-a-right,https://www.phrases.org.uk/meanings/two-wrongs-dont-make-a-right.html,V182,real
+RC129,Variety is the spice of life,low_real,expansion,dictionary_evidence_reviewed,,,,,,55,,https://dictionary.cambridge.org/dictionary/english/variety-is-the-spice-of-life,https://www.phrases.org.uk/meanings/proverbs.html,V172,real
+RC130,Walls have ears,high_real,expansion,dictionary_evidence_reviewed,,,,,,77,,https://dictionary.cambridge.org/dictionary/english/walls-have-ears,https://www.phrases.org.uk/meanings/proverbs.html,V194,real
+RC131,"Waste not, want not",high_real,expansion,dictionary_evidence_reviewed,,,,,,114,,https://dictionary.cambridge.org/dictionary/english/waste-not-want-not,https://www.phrases.org.uk/meanings/proverbs.html,V141,real
+RC132,"When in Rome, do as the Romans do",low_real,expansion,dictionary_evidence_reviewed,,,,,,26,,https://dictionary.cambridge.org/dictionary/english/when-in-rome-do-as-the-romans-do,https://www.phrases.org.uk/meanings/when-in-rome-do-as-the-romans-do.html,V181,real
+RC133,"Where there's a will, there's a way",high_real,expansion,dictionary_evidence_reviewed,,,,,,118,,https://dictionary.cambridge.org/dictionary/english/where-there-s-a-will-there-s-a-way,https://www.phrases.org.uk/meanings/proverbs.html,V042,real
+RC136,You can't make an omelette without breaking eggs,low_real,expansion,dictionary_evidence_reviewed,,,,,,4,,https://dictionary.cambridge.org/dictionary/english/you-can-t-make-an-omelette-without-breaking-eggs,https://www.phrases.org.uk/meanings/you-cant-make-an-omelette-without-breaking-eggs.html,V037,real
+RC137,You can't teach an old dog new tricks,low_real,expansion,dictionary_evidence_reviewed,,,,,,25,,https://dictionary.cambridge.org/dictionary/english/you-can-t-teach-an-old-dog-new-tricks,https://www.phrases.org.uk/meanings/you-cant-teach-an-old-dog-new-tricks.html,V195,real
+RC138,A blessing in disguise,high_real,expansion,dictionary_evidence_reviewed,,,,,,396,,https://dictionary.cambridge.org/dictionary/english/blessing-in-disguise,https://www.phrases.org.uk/meanings/a-blessing-in-disguise,V091,real
+RC139,A dime a dozen,high_real,expansion,dictionary_evidence_reviewed,,,,,,68,,https://dictionary.cambridge.org/dictionary/english/dime-a-dozen,https://www.phrases.org.uk/meanings/a-dime-a-dozen,V009,real
+RC140,A penny for your thoughts,high_real,expansion,dictionary_evidence_reviewed,,,,,,73,,https://dictionary.cambridge.org/dictionary/english/penny-for-your-thoughts,https://www.phrases.org.uk/meanings/a-penny-for-your-thoughts.html,V073,real
+RC141,A piece of cake,high_real,expansion,dictionary_evidence_reviewed,,,,,,368,,https://dictionary.cambridge.org/us/dictionary/english/piece-of-cake,https://www.phrases.org.uk/meanings/piece-of-cake.html,V001,real
+RC142,Back to square one,high_real,expansion,dictionary_evidence_reviewed,,,,,,314,,https://dictionary.cambridge.org/dictionary/english/back-to-square-one,https://www.phrases.org.uk/meanings/back-to-square-one.html,V154,real
+RC143,Barking up the wrong tree,high_real,expansion,dictionary_evidence_reviewed,,,,,,79,,https://dictionary.cambridge.org/dictionary/english/barking-up-the-wrong-tree,https://www.phrases.org.uk/meanings/barking-up-the-wrong-tree.html,V128,real
+RC144,Beat around the bush,high_real,expansion,dictionary_evidence_reviewed,,,,,,57,,https://dictionary.cambridge.org/dictionary/english/beat-around-the-bush,https://www.phrases.org.uk/meanings/beat-around-the-bush.html,V036,real
+RC145,Bite the bullet,high_real,expansion,dictionary_evidence_reviewed,,,,,,247,,https://dictionary.cambridge.org/dictionary/english/bite-the-bullet,https://www.phrases.org.uk/meanings/bite-the-bullet.html,V196,real
+RC146,Break the ice,high_real,expansion,dictionary_evidence_reviewed,,,,,,555,,https://dictionary.cambridge.org/dictionary/english/break-the-ice,https://www.phrases.org.uk/meanings/break-the-ice.html,V169,real
+RC147,Bury the hatchet,high_real,expansion,dictionary_evidence_reviewed,,,,,,347,,https://dictionary.cambridge.org/dictionary/english/bury-the-hatchet,https://www.phrases.org.uk/meanings/bury-the-hatchet.html,V096,real
+RC148,By the skin of your teeth,low_real,expansion,dictionary_evidence_reviewed,,,,,,6,,https://dictionary.cambridge.org/dictionary/english/by-the-skin-of-teeth,https://www.phrases.org.uk/meanings/83000.html,V049,real
+RC149,Call a spade a spade,high_real,expansion,dictionary_evidence_reviewed,,,,,,65,,https://dictionary.cambridge.org/dictionary/english/call-a-spade-a-spade,https://www.phrases.org.uk/meanings/call-a-spade-a-spade.html,V140,real
+RC150,Cut corners,high_real,expansion,dictionary_evidence_reviewed,,,,,,257,,https://dictionary.cambridge.org/dictionary/english/cut-corners,https://www.phrases.org.uk/meanings/cut-corners.html,V146,real
+RC151,Down in the dumps,high_real,expansion,dictionary_evidence_reviewed,,,,,,144,,https://dictionary.cambridge.org/dictionary/english/down-in-the-dumps,https://www.phrases.org.uk/meanings/down-in-the-dumps.html,V014,real
+RC152,Draw a blank,low_real,expansion,dictionary_evidence_reviewed,,,,,,44,,https://dictionary.cambridge.org/us/dictionary/english/draw-a-blank,https://www.phrases.org.uk/meanings/draw-a-blank.html,V122,real
+RC153,Face the music,high_real,expansion,dictionary_evidence_reviewed,,,,,,1463,,https://dictionary.cambridge.org/dictionary/english/face-the-music,https://www.phrases.org.uk/meanings/face-the-music.html,V066,real
+RC154,Hit the nail on the head,low_real,expansion,dictionary_evidence_reviewed,,,,,,49,,https://dictionary.cambridge.org/dictionary/english/hit-the-nail-on-the-head,https://www.phrases.org.uk/meanings/hit-the-nail-on-the-head.html,V078,real
+RC155,In a nutshell,high_real,expansion,dictionary_evidence_reviewed,,,,,,2106,,https://dictionary.cambridge.org/dictionary/english/in-a-nutshell,https://www.phrases.org.uk/meanings/in-a-nutshell.html,V060,real
+RC156,In the doldrums,high_real,expansion,dictionary_evidence_reviewed,,,,,,245,,https://dictionary.cambridge.org/dictionary/english/in-the-doldrums,https://www.phrases.org.uk/meanings/in-the-doldrums.html,V121,real
+RC157,In the nick of time,high_real,expansion,dictionary_evidence_reviewed,,,,,,1173,,https://dictionary.cambridge.org/dictionary/english/in-the-nick-of-time,https://www.phrases.org.uk/meanings/in-the-nick-of-time.html,V124,real
+RC158,Jump on the bandwagon,low_real,expansion,dictionary_evidence_reviewed,,,,,,36,,https://dictionary.cambridge.org/dictionary/english/jump-on-the-bandwagon,https://www.phrases.org.uk/meanings/jump-on-the-bandwagon.html,V092,real
+RC159,Jump the gun,high_real,expansion,dictionary_evidence_reviewed,,,,,,162,,https://dictionary.cambridge.org/dictionary/english/jump-the-gun,https://www.phrases.org.uk/meanings/jump-the-gun.html,V074,real
+RC160,Kick the bucket,high_real,expansion,dictionary_evidence_reviewed,,,,,,68,,https://dictionary.cambridge.org/dictionary/english/kick-the-bucket,https://www.phrases.org.uk/meanings/kick-the-bucket.html,V081,real
+RC161,On the ball,high_real,expansion,dictionary_evidence_reviewed,,,,,,2402,,https://dictionary.cambridge.org/dictionary/english/on-the-ball,https://www.phrases.org.uk/meanings/on-the-ball.html,V161,real
+RC162,Once in a blue moon,high_real,expansion,dictionary_evidence_reviewed,,,,,,257,,https://dictionary.cambridge.org/us/dictionary/english/once-in-a-blue-moon,https://www.phrases.org.uk/meanings/once-in-a-blue-moon.html,V165,real
+RC163,Open a can of worms,low_real,expansion,dictionary_evidence_reviewed,,,,,,18,,https://dictionary.cambridge.org/dictionary/english/open-a-can-of-worms,https://www.phrases.org.uk/meanings/open-a-can-of-worms.html,V155,real
+RC164,Pass the buck,high_real,expansion,dictionary_evidence_reviewed,,,,,,109,,https://dictionary.cambridge.org/dictionary/english/pass-the-buck,https://www.phrases.org.uk/meanings/pass-the-buck.html,V127,real
+RC165,Read between the lines,high_real,expansion,dictionary_evidence_reviewed,,,,,,259,,https://dictionary.cambridge.org/dictionary/english/read-between-the-lines,https://www.phrases.org.uk/meanings/read-between-the-lines.html,V130,real
+RC166,Red herring,high_real,expansion,dictionary_evidence_reviewed,,,,,,1481,,https://dictionary.cambridge.org/dictionary/english/red-herring,https://www.phrases.org.uk/meanings/red-herring.html,V156,real
+RC167,Rule of thumb,high_real,expansion,dictionary_evidence_reviewed,,,,,,1145,,https://dictionary.cambridge.org/dictionary/english/rule-of-thumb,https://www.phrases.org.uk/meanings/rule-of-thumb.html,V145,real
+RC168,Run out of steam,high_real,expansion,dictionary_evidence_reviewed,,,,,,190,,https://dictionary.cambridge.org/dictionary/english/run-out-of-steam,https://www.phrases.org.uk/meanings/308200.html,V133,real
+RC169,Skeleton in the closet,high_real,expansion,dictionary_evidence_reviewed,,,,,,101,,https://dictionary.cambridge.org/dictionary/english/skeleton-in-the-closet,https://www.phrases.org.uk/meanings/skeleton-in-the-closet.html,V131,real
+RC170,Spill the beans,high_real,expansion,dictionary_evidence_reviewed,,,,,,366,,https://dictionary.cambridge.org/dictionary/english/spill-the-beans,https://www.phrases.org.uk/meanings/spill-the-beans.html,V052,real
+RC171,Stick to your guns,high_real,expansion,dictionary_evidence_reviewed,,,,,,418,,https://dictionary.cambridge.org/us/dictionary/english/stick-to-guns,https://www.phrases.org.uk/meanings/stick-to-your-guns,V149,real
+RC172,Throw in the towel,high_real,expansion,dictionary_evidence_reviewed,,,,,,250,,https://dictionary.cambridge.org/dictionary/english/throw-in-the-towel,https://www.phrases.org.uk/meanings/throw-in-the-towel.html,V158,real
+RC173,Tie the knot,high_real,expansion,dictionary_evidence_reviewed,,,,,,1197,,https://dictionary.cambridge.org/us/dictionary/english/tie-the-knot,https://www.phrases.org.uk/meanings/tie-the-knot.html,V106,real
+RC174,Turn a blind eye,high_real,expansion,dictionary_evidence_reviewed,,,,,,560,,https://dictionary.cambridge.org/dictionary/english/turn-a-blind-eye,https://www.phrases.org.uk/meanings/turn-a-blind-eye.html,V105,real
+AD001,Count your bargains,altered,expansion,web_screened_pending_independent_review,,RC031,Count your blessings,high_real,high_real,,OpenAI Codex,,,V094,fabricated
+AD002,Tired men tell no tales,altered,expansion,web_screened_pending_independent_review,,RC033,Dead men tell no tales,high_real,high_real,,OpenAI Codex,,,V003,fabricated
+AD003,Easier sketched than stitched,altered,expansion,revised_web_screen_pending_review,,RC043,Easier said than done,high_real,high_real,,OpenAI Codex,,,V061,fabricated
+AD004,Every guest must claim his own chair,altered,expansion,revised_web_screen_pending_review,,RC046,Every man for himself,high_real,high_real,,OpenAI Codex,,,V053,fabricated
+AD005,Every mended window tells two stories,altered,expansion,revised_web_screen_pending_review,,RC047,Every picture tells a story,high_real,high_real,,OpenAI Codex,,,V077,fabricated
+AD006,"First to complain, first to be served",altered,expansion,web_screened_pending_independent_review,,RC051,"First come, first served",high_real,high_real,,OpenAI Codex,,,V051,fabricated
+AD007,Small things first,altered,expansion,prior_compositional_use_pending_review,,RC052,First things first,high_real,high_real,,OpenAI Codex,,,V048,fabricated
+AD008,Fools rush in where neighbours fear to tread,altered,expansion,web_screened_pending_independent_review,,RC054,Fools rush in where angels fear to tread,high_real,high_real,,OpenAI Codex,,,V173,fabricated
+AD009,Suspicion springs eternal in a locked house,altered,expansion,revised_web_screen_pending_review,,RC063,Hope springs eternal,high_real,high_real,,OpenAI Codex,,,V186,fabricated
+AD010,"If at first you don't succeed, ask, ask again",altered,expansion,web_screened_pending_independent_review,,RC066,"If at first you don't succeed, try, try again",high_real,high_real,,OpenAI Codex,,,V083,fabricated
+AD011,Ignorance is comfort until the bill arrives,altered,expansion,revised_web_screen_pending_review,,RC070,Ignorance is bliss,high_real,high_real,,OpenAI Codex,,,V028,fabricated
+AD012,It takes two to grumble,altered,expansion,web_screened_pending_independent_review,,RC073,It takes two to tango,high_real,high_real,,OpenAI Codex,,,V005,fabricated
+AD013,Live and let mend,altered,expansion,web_screened_pending_independent_review,,RC079,Live and let live,high_real,high_real,,OpenAI Codex,,,V099,fabricated
+AD014,Misery loves a familiar chair,altered,expansion,revised_web_screen_pending_review,,RC083,Misery loves company,high_real,high_real,,OpenAI Codex,,,V050,fabricated
+AD015,Small change speaks loudly,altered,expansion,web_screened_pending_independent_review,,RC085,Money talks,high_real,high_real,,OpenAI Codex,,,V171,fabricated
+AD016,No applause is good applause when the baby sleeps,altered,expansion,revised_web_screen_pending_review,,RC088,No news is good news,high_real,high_real,,OpenAI Codex,,,V067,fabricated
+AD017,Patience is a virtue until the soup gets cold,altered,expansion,revised_web_screen_pending_review,,RC095,Patience is a virtue,high_real,high_real,,OpenAI Codex,,,V134,fabricated
+AD018,A friendship wasn't built in a day,altered,expansion,web_screened_pending_independent_review,,RC098,Rome wasn't built in a day,high_real,high_real,,OpenAI Codex,,,V152,fabricated
+AD019,Silence is golden only when a question has been heard,altered,expansion,revised_web_screen_pending_review,,RC099,Silence is golden,high_real,high_real,,OpenAI Codex,,,V082,fabricated
+AD020,Still waters hide stones,altered,expansion,web_screened_pending_independent_review,,RC103,Still waters run deep,high_real,high_real,,OpenAI Codex,,,V126,fabricated
+AD021,The quiet customer is always right,altered,expansion,web_screened_pending_independent_review,,RC107,The customer is always right,high_real,high_real,,OpenAI Codex,,,V112,fabricated
+AD022,The deadline justifies the means,altered,expansion,web_screened_pending_independent_review,,RC111,The end justifies the means,high_real,high_real,,OpenAI Codex,,,V006,fabricated
+AD023,The pencil is mightier than the stamp,altered,expansion,web_screened_pending_independent_review,,RC113,The pen is mightier than the sword,high_real,high_real,,OpenAI Codex,,,V032,fabricated
+AD024,Truth is tidier than fiction,altered,expansion,web_screened_pending_independent_review,,RC126,Truth is stranger than fiction,high_real,high_real,,OpenAI Codex,,,V089,fabricated
+AD025,Two bargains don't make a budget,altered,expansion,web_screened_pending_independent_review,,RC128,Two wrongs don't make a right,high_real,high_real,,OpenAI Codex,,,V108,fabricated
+AD026,A small spill is as good as a flood on a clean shirt,altered,expansion,revised_web_screen_gpt_self_review,,RC012,A miss is as good as a mile,low_real,low_real,,OpenAI Codex,,,V047,fabricated
+AD027,A blunt broom sweeps in circles,altered,expansion,revised_web_screen_pending_review,,RC013,A new broom sweeps clean,low_real,low_real,,OpenAI Codex,,,V024,fabricated
+AD028,Better the road you know than the road you don't,altered,expansion,web_screened_pending_independent_review,,RC022,Better the devil you know than the devil you don't,low_real,low_real,,OpenAI Codex,,,V119,fabricated
+AD029,"Cold feet, warm welcome",altered,expansion,web_screened_pending_independent_review,,RC030,"Cold hands, warm heart",low_real,low_real,,OpenAI Codex,,,V013,fabricated
+AD030,Cut your plans according to your purse,altered,expansion,web_screened_pending_independent_review,,RC032,Cut your coat according to your cloth,low_real,low_real,,OpenAI Codex,,,V180,fabricated
+AD031,Different strokes for different fences,altered,expansion,revised_web_screen_pending_review,,RC034,Different strokes for different folks,low_real,low_real,,OpenAI Codex,,,V018,fabricated
+AD032,Early to bed and early to rise makes the cook first to the fire,altered,expansion,revised_web_screen_pending_review,,RC042,"Early to bed and early to rise makes a man healthy, wealthy and wise",low_real,low_real,,OpenAI Codex,,,V107,fabricated
+AD033,"Finders count their prizes, losers count their steps",altered,expansion,revised_web_screen_pending_review,,RC050,"Finders keepers, losers weepers",low_real,low_real,,OpenAI Codex,,,V118,fabricated
+AD034,He who pays the cook chooses the menu,altered,expansion,web_screened_pending_independent_review,,RC060,He who pays the piper calls the tune,low_real,low_real,,OpenAI Codex,,,V084,fabricated
+AD035,Carts have their courses,altered,expansion,web_screened_pending_independent_review,,RC064,Horses for courses,low_real,low_real,,OpenAI Codex,,,V110,fabricated
+AD036,"If you can't beat them, ask how they train",altered,expansion,revised_web_screen_pending_review,,RC069,"If you can't beat them, join them",low_real,low_real,,OpenAI Codex,,,V065,fabricated
+AD037,"Love me, love my muddy boots",altered,expansion,revised_web_screen_pending_review,,RC081,"Love me, love my dog",low_real,low_real,,OpenAI Codex,,,V011,fabricated
+AD038,Make the best of a dull job,altered,expansion,web_screened_pending_independent_review,,RC082,Make the best of a bad job,low_real,low_real,,OpenAI Codex,,,V151,fabricated
+AD039,Ideas don't grow on shelves,altered,expansion,web_screened_pending_independent_review,,RC084,Money doesn't grow on trees,low_real,low_real,,OpenAI Codex,,,V116,fabricated
+AD040,"Nothing mended, nothing gained",altered,expansion,web_screened_pending_independent_review,,RC091,"Nothing ventured, nothing gained",low_real,low_real,,OpenAI Codex,,,V189,fabricated
+AD041,Spare the bell and spoil the lesson,altered,expansion,web_screened_pending_independent_review,,RC102,Spare the rod and spoil the child,low_real,low_real,,OpenAI Codex,,,V088,fabricated
+AD042,Strike while the kettle is hot,altered,expansion,web_screened_pending_independent_review,,RC104,Strike while the iron is hot,low_real,low_real,,OpenAI Codex,,,V147,fabricated
+AD043,"The louder they are, the sooner they lose their voices",altered,expansion,revised_web_screen_pending_review,,RC106,"The bigger they are, the harder they fall",low_real,low_real,,OpenAI Codex,,,V085,fabricated
+AD044,The quietest hour is just before the market opens,altered,expansion,web_screened_pending_independent_review,,RC108,The darkest hour is just before the dawn,low_real,low_real,,OpenAI Codex,,,V177,fabricated
+AD045,The early bird catches the falling frost,altered,expansion,revised_web_screen_pending_review,,RC110,The early bird catches the worm,low_real,low_real,,OpenAI Codex,,,V044,fabricated
+AD046,The grass grows shorter across the fence,altered,expansion,web_screened_pending_independent_review,,RC112,The grass is always greener on the other side,low_real,low_real,,OpenAI Codex,,,V054,fabricated
+AD047,The proof of the recipe is in the washing-up,altered,expansion,web_screened_pending_independent_review,,RC114,The proof of the pudding is in the eating,low_real,low_real,,OpenAI Codex,,,V071,fabricated
+AD048,The rattling wheel gets the spare bolt,altered,expansion,revised_web_screen_pending_review,,RC115,The squeaky wheel gets the grease,low_real,low_real,,OpenAI Codex,,,V139,fabricated
+AD049,There are plenty of nets in the sea,altered,expansion,web_screened_pending_independent_review,,RC116,There are plenty of fish in the sea,low_real,low_real,,OpenAI Codex,,,V093,fabricated
+AD050,There's a time and a place for every apology,altered,expansion,web_screened_pending_independent_review,,RC118,There's a time and a place for everything,low_real,low_real,,OpenAI Codex,,,V117,fabricated
+ND001,A lantern shows the step your pride skips,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V170,fabricated
+ND002,Stack the dishes before you count the guests,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V187,fabricated
+ND003,A bridge needs bolts more than applause,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V142,fabricated
+ND004,The gardener who labels seeds can afford to forget,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V035,fabricated
+ND005,A soft brush saves what a sharp blade scratches,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V179,fabricated
+ND006,Salt the soup after the last guest tastes it,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V095,fabricated
+ND007,A porch remembers who waited in the rain,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V063,fabricated
+ND008,"When the river rises, carry the flour upstairs",novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V136,fabricated
+ND009,The smallest chisel leaves the roomiest margin,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V015,fabricated
+ND010,A crooked trellis teaches the vine no straight lines,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V021,fabricated
+ND011,A folded map remembers none of your wrong turns,novel,expansion,revised_web_screen_pending_review,,,,,,,OpenAI Codex,,,V045,fabricated
+ND012,Sweep the threshold before the wind takes a turn,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V057,fabricated
+ND013,A small leak will find the only unpainted nail,novel,expansion,revised_web_screen_gpt_self_review,,,,,,,OpenAI Codex,,,V026,fabricated
+ND014,Good stitching begins where the tear ends,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V200,fabricated
+ND015,The guest who comes early can help set the table,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V125,fabricated
+ND016,Carry the bowl level when your hands are cold,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V075,fabricated
+ND017,An extra button is cheaper than a lost coat,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V175,fabricated
+ND018,Borrow a stool before you promise a shelf,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V016,fabricated
+ND019,The last knot is hardest on tired fingers,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V164,fabricated
+ND020,Even a straight nail needs a steady hand,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V115,fabricated
+ND021,Leave a clean cup for the next traveller,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V012,fabricated
+ND022,A cook learns more from crumbs than compliments,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V041,fabricated
+ND023,Wax the drawer before you blame the wood,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V040,fabricated
+ND024,A rushed packer carries the rattle all the way home,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V190,fabricated
+ND025,A paper crown won't shade your eyes,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V101,fabricated
+ND026,You can polish a handle and still forget the hinge,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V090,fabricated
+ND027,The first puddle teaches the boots their trade,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V064,fabricated
+ND028,Offer the spare chair while the kettle is warm,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V070,fabricated
+ND029,Save the chalk for the wall that stays dry,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V111,fabricated
+ND030,A careful courier reads the number twice,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V072,fabricated
+ND031,A loose gate gives its own weather report,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V138,fabricated
+ND032,A shallow drawer makes lost things easier to count,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V162,fabricated
+ND033,Fresh rope grips when the old knots fail,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V159,fabricated
+ND034,The plum that bruises first goes into the jam,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V104,fabricated
+ND035,A patient tailor leaves room for the winter coat,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V098,fabricated
+ND036,Flour keeps a record of every careless sleeve,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V166,fabricated
+ND037,Listen for the loose board before you carry the china,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V025,fabricated
+ND038,A second hook keeps the wet coat off the floor,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V002,fabricated
+ND039,The cold forge gives no answer to a heavy hammer,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V192,fabricated
+ND040,A fast pen cannot replace a second reading,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V197,fabricated
+ND041,Dry the bench before you invite a stranger to sit,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V160,fabricated
+ND042,Let the first loaf cool while you knead the next,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V174,fabricated
+ND043,A bright awning gives little shelter in a crosswind,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V058,fabricated
+ND044,The neighbour with the ladder still needs someone to steady it,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V004,fabricated
+ND045,Spare handles belong in the shop that breaks them,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V030,fabricated
+ND046,A runner remembers the corner that hid the wind,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V038,fabricated
+ND047,Do the folding while the cloth is still warm,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V080,fabricated
+ND048,The cupboard can only hold what the hinges can bear,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V178,fabricated
+ND049,A careful mason keeps the smallest stones within reach,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V109,fabricated
+ND050,Take your gloves off before you blame the needle,novel,expansion,web_screened_pending_independent_review,,,,,,,OpenAI Codex,,,V135,fabricated

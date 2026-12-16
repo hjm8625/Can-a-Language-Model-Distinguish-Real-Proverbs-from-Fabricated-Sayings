@@ -1,0 +1,17 @@
+{
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_revision": null,
+  "input_sha256": "06ddedebe18236f8c89ea25b845ca03380520342e2891869e765d6a4c3efdaae",
+  "output_sha256": "f5fde95b44ee6354c0b0c08ca4bbc7ed335043558c9a433e08d3683216dbaf64",
+  "num_scores": 200,
+  "batch_size": 8,
+  "system_prompt": "You are evaluating English expressions. Follow the classification instructions exactly and output only the requested label.",
+  "user_prompt_template": "Determine whether the expression below is a conventionally established English expression of one of the types listed below.\n\nLabels:\n- real: a conventionally established English proverb, saying, idiom, or proverbial phrase\n- fabricated: a proverb-like expression that is not conventionally established as any of those types\n\nAnswer with exactly one label: real or fabricated.\nDo not provide an explanation.\n\nExpression: \"{sentence}\"\n\nLabel:",
+  "real_token_ids": [
+    1931,
+    7951
+  ],
+  "score_definition": "Sum of full-vocabulary softmax probabilities for the label's single-token spellings at the first assistant position.",
+  "torch_version": "2.14.1+cu130",
+  "transformers_version": "5.24.0"
+}

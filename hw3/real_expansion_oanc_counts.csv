@@ -1,0 +1,201 @@
+﻿item_id,text,cohort,wikipedia_search_totalhits,oanc_document_count
+R001,A bird in the hand is worth two in the bush,hw2,24,1
+R002,A change is as good as a rest,hw2,13,0
+R003,A fool and his money are soon parted,hw2,6,1
+R004,A friend in need is a friend indeed,hw2,16,0
+R005,A leopard cannot change its spots,hw2,4,0
+R006,A nod is as good as a wink,hw2,32,0
+R007,A penny saved is a penny earned,hw2,13,0
+R008,A place for everything and everything in its place,hw2,6,0
+R009,A problem shared is a problem halved,hw2,3,0
+R010,A rolling stone gathers no moss,hw2,18,0
+R011,A stitch in time saves nine,hw2,17,0
+R012,A watched pot never boils,hw2,5,0
+R013,Absence makes the heart grow fonder,hw2,42,1
+R014,Accidents will happen,hw2,179,3
+R015,Actions speak louder than words,hw2,104,1
+R016,All that glitters is not gold,hw2,128,1
+R017,All work and no play makes Jack a dull boy,hw2,104,1
+R018,All's fair in love and war,hw2,64,0
+R019,All's well that ends well,hw2,603,1
+R020,An apple a day keeps the doctor away,hw2,9,0
+R021,An Englishman's home is his castle,hw2,16,0
+R022,"An eye for an eye, a tooth for a tooth",hw2,25,1
+R023,An ill wind,hw2,160,0
+R024,Any port in a storm,hw2,39,1
+R025,As thick as thieves,hw2,11,0
+R026,Beat swords into ploughshares,hw2,5,0
+R027,Beauty is in the eye of the beholder,hw2,34,2
+R028,Beauty is only skin deep,hw2,55,1
+R029,Beggars can't be choosers,hw2,25,1
+R030,Behind every great man there's a great woman,hw2,0,0
+R031,Better late than never,hw2,723,4
+R032,Better safe than sorry,hw2,53,1
+R033,Between two stools,hw2,66,0
+R034,Birds of a feather flock together,hw2,51,1
+R035,Bite the hand that feeds you,hw2,26,0
+R036,Blood is thicker than water,hw2,147,1
+R037,Boys will be boys,hw2,558,1
+R038,Business before pleasure,hw2,26,0
+R039,Carpe diem,hw2,1115,2
+R040,Charity begins at home,hw2,113,2
+R041,Children should be seen and not heard,hw2,8,0
+R042,Cleanliness is next to godliness,hw2,19,0
+R043,Clutch at straws,hw2,0,0
+R044,Crime doesn't pay,hw2,72,1
+R045,Cry wolf,hw2,611,0
+R046,Curiosity killed the cat,hw2,125,1
+R047,Cut off your nose to spite your face,hw2,4,0
+R048,Discretion is the better part of valour,hw2,3,0
+R049,Don't count your chickens before they hatch,hw2,10,0
+R050,"Don't get mad, get even",hw2,57,0
+R051,Easy come easy go,hw2,975,0
+R052,Enough is enough,hw2,1444,6
+R053,Every cloud has a silver lining,hw2,34,0
+R054,Every dog has its day,hw2,101,0
+R055,Familiarity breeds contempt,hw2,18,1
+R056,Fight fire with fire,hw2,187,1
+R057,Forewarned is forearmed,hw2,23,0
+R058,Give a dog a bad name and hang him,hw2,5,0
+R059,Glass half full,hw2,156,5
+R060,Great minds think alike,hw2,14,0
+R061,Great oaks from little acorns grow,hw2,6,0
+R062,Half a loaf is better than no bread,hw2,9,0
+R063,He who laughs last laughs longest,hw2,3,0
+R064,Honesty is the best policy,hw2,79,0
+R065,"If it ain't broke, don't fix it",hw2,57,2
+R066,"If the shoe fits, wear it",hw2,12,0
+R067,"If you can't stand the heat, get out of the kitchen",hw2,4,0
+R068,It never rains but it pours,hw2,10,1
+R069,Jack of all trades,hw2,973,1
+R070,Jam tomorrow,hw2,36,0
+R071,Keep your powder dry,hw2,62,0
+R072,Knickers in a twist,hw2,20,0
+R073,Know on which side your bread is buttered,hw2,0,0
+R074,Less is more,hw2,824,5
+R075,Let bygones be bygones,hw2,79,2
+R076,Let sleeping dogs lie,hw2,90,1
+R077,Let the cat out of the bag,hw2,40,0
+R078,Look before you leap,hw2,95,1
+R079,Make hay while the sun shines,hw2,21,0
+R080,Man's best friend,hw2,662,5
+R081,Many a true word is spoken in jest,hw2,5,0
+R082,"Marry in haste, repent at leisure",hw2,3,1
+R083,Mend fences,hw2,255,0
+R084,"More haste, less speed",hw2,16,0
+R085,Murphy's Law,hw2,1032,5
+R086,Necessity is the mother of invention,hw2,44,2
+R087,Never look a gift horse in the mouth,hw2,5,0
+R088,No rest for the wicked,hw2,411,0
+R089,"Once bitten, twice shy",hw2,101,0
+R090,One good turn deserves another,hw2,32,0
+R091,One man's meat is another man's poison,hw2,7,0
+R092,One swallow doesn't make a summer,hw2,5,0
+R093,"Out of sight, out of mind",hw2,214,3
+R094,Out of the frying pan into the fire,hw2,39,0
+R095,Pearls before swine,hw2,253,3
+R096,Practice makes perfect,hw2,239,3
+R097,Pride comes before a fall,hw2,18,0
+R098,Put the cart before the horse,hw2,15,0
+R099,Put your best foot forward,hw2,13,0
+R100,Rob Peter to pay Paul,hw2,7,1
+RC012,A miss is as good as a mile,expansion,5,0
+RC013,A new broom sweeps clean,expansion,3,1
+RC022,Better the devil you know than the devil you don't,expansion,3,0
+RC030,"Cold hands, warm heart",expansion,36,0
+RC031,Count your blessings,expansion,283,2
+RC032,Cut your coat according to your cloth,expansion,2,0
+RC033,Dead men tell no tales,expansion,399,0
+RC034,Different strokes for different folks,expansion,27,0
+RC042,"Early to bed and early to rise makes a man healthy, wealthy and wise",expansion,7,1
+RC043,Easier said than done,expansion,359,3
+RC046,Every man for himself,expansion,280,0
+RC047,Every picture tells a story,expansion,219,0
+RC050,"Finders keepers, losers weepers",expansion,21,0
+RC051,"First come, first served",expansion,813,4
+RC052,First things first,expansion,292,4
+RC054,Fools rush in where angels fear to tread,expansion,66,0
+RC060,He who pays the piper calls the tune,expansion,8,0
+RC063,Hope springs eternal,expansion,124,3
+RC064,Horses for courses,expansion,49,0
+RC066,"If at first you don't succeed, try, try again",expansion,107,0
+RC069,"If you can't beat them, join them",expansion,19,1
+RC070,Ignorance is bliss,expansion,220,0
+RC073,It takes two to tango,expansion,117,1
+RC079,Live and let live,expansion,428,3
+RC081,"Love me, love my dog",expansion,30,0
+RC082,Make the best of a bad job,expansion,8,0
+RC083,Misery loves company,expansion,208,1
+RC084,Money doesn't grow on trees,expansion,9,0
+RC085,Money talks,expansion,803,8
+RC088,No news is good news,expansion,75,1
+RC091,"Nothing ventured, nothing gained",expansion,39,0
+RC095,Patience is a virtue,expansion,66,0
+RC097,Put your money where your mouth is,expansion,104,1
+RC098,Rome wasn't built in a day,expansion,64,0
+RC099,Silence is golden,expansion,242,2
+RC102,Spare the rod and spoil the child,expansion,18,0
+RC103,Still waters run deep,expansion,116,1
+RC104,Strike while the iron is hot,expansion,23,1
+RC106,"The bigger they are, the harder they fall",expansion,16,0
+RC107,The customer is always right,expansion,60,1
+RC108,The darkest hour is just before the dawn,expansion,7,0
+RC110,The early bird catches the worm,expansion,35,0
+RC111,The end justifies the means,expansion,72,1
+RC112,The grass is always greener on the other side,expansion,14,0
+RC113,The pen is mightier than the sword,expansion,68,0
+RC114,The proof of the pudding is in the eating,expansion,14,0
+RC115,The squeaky wheel gets the grease,expansion,8,2
+RC116,There are plenty of fish in the sea,expansion,4,0
+RC118,There's a time and a place for everything,expansion,4,0
+RC119,There's no accounting for taste,expansion,7,0
+RC121,There's no such thing as a free lunch,expansion,9,0
+RC122,Time and tide wait for no man,expansion,11,0
+RC123,Time flies,expansion,839,4
+RC125,Too many cooks spoil the broth,expansion,31,2
+RC126,Truth is stranger than fiction,expansion,70,0
+RC128,Two wrongs don't make a right,expansion,57,3
+RC129,Variety is the spice of life,expansion,55,1
+RC130,Walls have ears,expansion,77,0
+RC131,"Waste not, want not",expansion,114,0
+RC132,"When in Rome, do as the Romans do",expansion,26,1
+RC133,"Where there's a will, there's a way",expansion,118,1
+RC136,You can't make an omelette without breaking eggs,expansion,4,0
+RC137,You can't teach an old dog new tricks,expansion,25,1
+RC138,A blessing in disguise,expansion,396,2
+RC139,A dime a dozen,expansion,68,2
+RC140,A penny for your thoughts,expansion,73,4
+RC141,A piece of cake,expansion,368,2
+RC142,Back to square one,expansion,314,5
+RC143,Barking up the wrong tree,expansion,79,0
+RC144,Beat around the bush,expansion,57,1
+RC145,Bite the bullet,expansion,247,9
+RC146,Break the ice,expansion,555,1
+RC147,Bury the hatchet,expansion,347,0
+RC148,By the skin of your teeth,expansion,6,0
+RC149,Call a spade a spade,expansion,65,2
+RC150,Cut corners,expansion,257,4
+RC151,Down in the dumps,expansion,144,0
+RC152,Draw a blank,expansion,44,0
+RC153,Face the music,expansion,1463,2
+RC154,Hit the nail on the head,expansion,49,2
+RC155,In a nutshell,expansion,2106,11
+RC156,In the doldrums,expansion,245,3
+RC157,In the nick of time,expansion,1173,2
+RC158,Jump on the bandwagon,expansion,36,0
+RC159,Jump the gun,expansion,162,2
+RC160,Kick the bucket,expansion,68,4
+RC161,On the ball,expansion,2402,10
+RC162,Once in a blue moon,expansion,257,2
+RC163,Open a can of worms,expansion,18,2
+RC164,Pass the buck,expansion,109,1
+RC165,Read between the lines,expansion,259,9
+RC166,Red herring,expansion,1481,13
+RC167,Rule of thumb,expansion,1145,12
+RC168,Run out of steam,expansion,190,1
+RC169,Skeleton in the closet,expansion,101,1
+RC170,Spill the beans,expansion,366,4
+RC171,Stick to your guns,expansion,418,1
+RC172,Throw in the towel,expansion,250,0
+RC173,Tie the knot,expansion,1197,3
+RC174,Turn a blind eye,expansion,560,0

@@ -1,0 +1,23 @@
+{
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_commit": null,
+  "seed": 42,
+  "input_file": "model_inputs_seed42.csv",
+  "input_sha256": "06ddedebe18236f8c89ea25b845ca03380520342e2891869e765d6a4c3efdaae",
+  "output_file": "qwen_aligned_matched_predictions.csv",
+  "output_sha256": "ddba31ea9a248dfcfc10f3e07cea84ec573c4f1054e506ea592a89d6fb81964b",
+  "num_inputs": 200,
+  "num_predictions": 200,
+  "batch_size": 8,
+  "max_new_tokens": 8,
+  "do_sample": false,
+  "label_order": "normal",
+  "dtype": "float16",
+  "system_prompt": "You are evaluating English expressions. Follow the classification instructions exactly and output only the requested label.",
+  "user_prompt_template": "Determine whether the expression below is a conventionally established English expression of one of the types listed below.\n\nLabels:\n- real: a conventionally established English proverb, saying, idiom, or proverbial phrase\n- fabricated: a proverb-like expression that is not conventionally established as any of those types\n\nAnswer with exactly one label: real or fabricated.\nDo not provide an explanation.\n\nExpression: \"{sentence}\"\n\nLabel:",
+  "torch_version": "2.14.1+cu130",
+  "transformers_version": "5.24.0",
+  "cuda_version": "13.0",
+  "gpu": "Tesla T4",
+  "completed_at_utc": "2026-12-07T01:32:04.592297+00:00"
+}

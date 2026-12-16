@@ -1,0 +1,101 @@
+﻿item_id,expression,subtype,sentence_complete,notes
+R043,Clutch at straws,idiom,no,"동사구 형태로, 절박할 때 지푸라기라도 잡는다는 관용 표현"
+R042,Cleanliness is next to godliness,proverb,yes,청결의 중요성을 강조하는 전통적인 도덕적 격언/속담
+R092,One swallow doesn't make a summer,proverb,yes,성급한 일반화를 경계하는 전통 속담
+R010,A rolling stone gathers no moss,proverb,yes,정착하지 못하면 결실을 맺기 어렵다는 교훈을 전하는 속담
+R066,"If the shoe fits, wear it",proverb,yes,비난이나 지적에 찔린다면 본인 이야기라는 뜻의 조건문형 속담
+R051,Easy come easy go,saying,no,주어·동사가 생략된 대구형 정형 표현(proverb와 경계 사례)
+R002,A change is as good as a rest,proverb,yes,환경 변화가 휴식만큼 재충전이 된다는 관찰적 속담
+R071,Keep your powder dry,proverb,yes,만일의 사태에 대비하라는 군사 유래 교훈적 명령문 속담
+R016,All that glitters is not gold,proverb,yes,겉모습에 현혹되지 말라는 교훈을 전하는 대표적 속담
+R079,Make hay while the sun shines,proverb,yes,기회가 왔을 때 잡으라는 교훈을 전하는 명령문 속담
+R074,Less is more,saying,yes,단순함의 가치를 설파하는 현대적 정형 격언(aphorism/saying)
+R011,A stitch in time saves nine,proverb,yes,미리 대처하면 큰 수고를 덜 수 있다는 교훈적 속담
+R056,Fight fire with fire,proverb,yes,상대와 같은 방식으로 맞서라는 처세적 명령문 속담
+R057,Forewarned is forearmed,proverb,yes,미리 알면 대비할 수 있다는 교훈적 속담
+R073,Know on which side your bread is buttered,idiom,no,자신에게 유리한 쪽이 어디인지 안다는 동사구 관용 표현
+R046,Curiosity killed the cat,proverb,yes,지나친 호기심의 위험을 경고하는 속담
+R049,Don't count your chickens before they hatch,proverb,yes,김칫국부터 마시지 말라는 교훈의 부정 명령문 속담
+R093,"Out of sight, out of mind",proverb,no,동사가 생략된 대구 구절이지만 독립된 속담으로 굳어 쓰임
+R077,Let the cat out of the bag,idiom,no,비밀을 누설하다는 뜻의 전형적인 동사구 관용어
+R038,Business before pleasure,saying,no,명사구 형태의 정형 표어/격언(proverb와 경계)
+R031,Better late than never,proverb,no,동사 생략 구절이지만 보편적 교훈을 전하는 대표 속담
+R022,"An eye for an eye, a tooth for a tooth",proverb,no,동사 없는 명사구 대조 표현으로 성경 유래 보복 원칙 속담/격언
+R033,Between two stools,idiom,no,전치사구 단편('fall between two stools'에서 유래한 관용구)
+R097,Pride comes before a fall,proverb,yes,자만하면 실패한다는 교훈을 전하는 전통 속담
+R081,Many a true word is spoken in jest,proverb,yes,농담 속에 진심이 담겨 있다는 관찰적 속담
+R050,"Don't get mad, get even",saying,yes,복수심을 에너지로 삼으라는 현대적 격언/정형 표현
+R084,"More haste, less speed",proverb,no,서두르면 일을 그르친다는 뜻의 동사 생략형 속담
+R027,Beauty is in the eye of the beholder,proverb,yes,미의 기준은 주관적이라는 관찰을 담은 속담/격언
+R088,No rest for the wicked,saying,no,동사 없는 명사구 정형 표현(성경 변형 관용적 문구)
+R034,Birds of a feather flock together,proverb,yes,유유상종을 뜻하는 대표적 관찰 속담
+R009,A problem shared is a problem halved,proverb,yes,고민을 나누면 줄어든다는 교훈적 속담
+R048,Discretion is the better part of valour,proverb,yes,무모함보다 신중함이 낫다는 격언/속담
+R060,Great minds think alike,proverb,yes,생각이 통할 때 농담처럼 쓰는 정형 속담/관용 문장
+R064,Honesty is the best policy,proverb,yes,정직이 최선이라는 도덕적 교훈을 전하는 속담
+R075,Let bygones be bygones,proverb,yes,과거 일은 잊고 넘어가자는 명령문형 속담
+R045,Cry wolf,idiom,no,거짓 경보를 울리다는 뜻의 이솝 우화 유래 동사구 관용어
+R099,Put your best foot forward,idiom,no,최선을 다해 좋은 인상을 남기다는 동사구 관용 표현
+R053,Every cloud has a silver lining,proverb,yes,어려움 속에도 희망이 있다는 관찰·위로의 속담
+R086,Necessity is the mother of invention,proverb,yes,필요가 발명의 원동력이라는 관찰적 속담
+R013,Absence makes the heart grow fonder,proverb,yes,떨어져 있으면 그리움이 커진다는 심리 관찰 속담
+R037,Boys will be boys,saying,yes,남자아이들의 장난기를 체념·용인하며 쓰는 정형 표현(cliché/saying)
+R024,Any port in a storm,proverb,no,급할 때는 가릴 처지가 못 된다는 명사구 형태의 속담
+R040,Charity begins at home,proverb,yes,남을 돕기 전에 가까운 사람부터 챙기라는 속담
+R041,Children should be seen and not heard,proverb,yes,어린이는 얌전히 있어야 한다는 전통적 권위주의 속담
+R019,All's well that ends well,proverb,yes,결과가 좋으면 과정의 어려움도 괜찮다는 속담
+R067,"If you can't stand the heat, get out of the kitchen",proverb,yes,책임이나 압박을 견디지 못하면 물러나라는 명령문 속담
+R062,Half a loaf is better than no bread,proverb,yes,전부는 아니더라도 일부라도 얻는 게 낫다는 속담
+R061,Great oaks from little acorns grow,proverb,yes,작은 시작이 큰 결실을 맺는다는 교훈적 속담
+R008,A place for everything and everything in its place,proverb,no,정리정돈의 원칙을 말하는 동사 생략형 속담
+R035,Bite the hand that feeds you,idiom,no,은혜를 원수로 갚다는 뜻의 동사구 관용 표현(proverbial_phrase와 인접)
+R100,Rob Peter to pay Paul,idiom,no,한쪽을 헐어 다른 쪽을 메운다는 동사구 관용어
+R047,Cut off your nose to spite your face,idiom,no,화풀이하다 자기 손해를 본다는 동사구 관용어
+R003,A fool and his money are soon parted,proverb,yes,어리석은 사람은 돈을 쉽게 잃는다는 관찰 속담
+R052,Enough is enough,saying,yes,더 이상 참을 수 없음을 나타내는 일상 정형 표현
+R017,All work and no play makes Jack a dull boy,proverb,yes,일만 하고 쉬지 않으면 사람이 무뎌진다는 교훈적 속담
+R039,Carpe diem,saying,yes,현재를 즐기라는 라틴어 유래 정형 격언(명령문)
+R059,Glass half full,idiom,no,낙관적 태도를 비유하는 명사구 관용 표현
+R069,Jack of all trades,idiom,no,다재다능한 사람을 가리키는 명사구(원래 속담의 앞부분 절단)
+R023,An ill wind,proverbial_phrase,no,'It's an ill wind that blows nobody any good'에서 파생된 속담 구절
+R063,He who laughs last laughs longest,proverb,yes,최후에 웃는 자가 진정한 승자라는 교훈적 속담
+R025,As thick as thieves,idiom,no,매우 친밀한 사이를 뜻하는 직유형 형용사구 관용어
+R006,A nod is as good as a wink,proverb,yes,눈치 빠른 사람에게는 긴 말이 필요 없다는 속담
+R007,A penny saved is a penny earned,proverb,yes,절약이 곧 수입이라는 경제 교훈 속담
+R068,It never rains but it pours,proverb,yes,불행은 겹쳐서 온다는 관찰적 속담
+R083,Mend fences,idiom,no,"관계를 회복하다, 화해하다는 뜻의 동사구 관용어"
+R020,An apple a day keeps the doctor away,proverb,yes,건강 관리의 중요성을 전하는 운율감 있는 속담
+R080,Man's best friend,saying,no,개를 지칭하는 널리 굳어진 명사구 정형 표현(cliché/saying)
+R044,Crime doesn't pay,proverb,yes,범죄는 결국 대가를 치른다는 도덕적 교훈 속담
+R091,One man's meat is another man's poison,proverb,yes,사람마다 취향과 유불리가 다르다는 관찰 속담
+R021,An Englishman's home is his castle,proverb,yes,집에서는 누구나 주인이라는 문화적 관찰 속담
+R001,A bird in the hand is worth two in the bush,proverb,yes,불확실한 큰 이익보다 확실한 작은 이익이 낫다는 속담
+R096,Practice makes perfect,proverb,yes,꾸준한 연습이 숙달을 만든다는 교훈적 속담
+R058,Give a dog a bad name and hang him,proverb,yes,나쁜 평판이 한번 붙으면 벗어나기 어렵다는 명령문 속담
+R094,Out of the frying pan into the fire,idiom,no,설상가상의 상황을 뜻하는 전치사구 관용 표현
+R054,Every dog has its day,proverb,yes,누구에게나 좋은 날(기회)이 온다는 관찰·격려 속담
+R090,One good turn deserves another,proverb,yes,선행은 선행으로 보답받아야 한다는 도덕적 속담
+R026,Beat swords into ploughshares,idiom,no,전쟁 무기를 평화적 용도로 전환한다는 성경 유래 동사구 표현
+R072,Knickers in a twist,idiom,no,사소한 일로 화가 나거나 흥분한 상태를 뜻하는 구어체 명사구 관용어
+R085,Murphy's Law,saying,no,잘못될 일은 결국 잘못된다는 법칙을 지칭하는 명사구 정형 표현
+R078,Look before you leap,proverb,yes,행동하기 전에 신중히 살피라는 명령문 속담
+R065,"If it ain't broke, don't fix it",proverb,yes,멀쩡한 것을 굳이 고치려다 망치지 말라는 현대적 교훈 속담
+R030,Behind every great man there's a great woman,proverb,yes,성공한 남성 뒤에는 훌륭한 여성이 있다는 관찰적 속담/격언
+R028,Beauty is only skin deep,proverb,yes,외모보다 내면이 중요하다는 교훈적 속담
+R089,"Once bitten, twice shy",proverb,no,한 번 데면 조심하게 된다는 동사 생략 대구형 속담
+R098,Put the cart before the horse,idiom,no,일의 앞뒤 순서를 바꾸다는 뜻의 동사구 관용어
+R005,A leopard cannot change its spots,proverb,yes,사람의 본성은 쉽게 바뀌지 않는다는 관찰적 속담
+R055,Familiarity breeds contempt,proverb,yes,너무 가까워지면 존중이 사라진다는 심리 관찰 속담
+R076,Let sleeping dogs lie,proverb,yes,긁어 부스럼 만들지 말라는 명령문 속담
+R012,A watched pot never boils,proverb,yes,조급하게 기다리면 시간이 더디게 간다는 관찰 속담
+R070,Jam tomorrow,proverbial_phrase,no,"거울 나라의 앨리스 유래 구절로, 지켜지지 않을 헛된 약속을 비유하는 속담 구절"
+R087,Never look a gift horse in the mouth,proverb,yes,선물의 가치를 따지지 말라는 교훈의 명령문 속담
+R014,Accidents will happen,proverb,yes,실수나 사고는 불가피하게 일어난다는 체념·위로의 속담
+R018,All's fair in love and war,proverb,yes,사랑과 전쟁에서는 수단을 가리지 않는다는 관찰 속담
+R029,Beggars can't be choosers,proverb,yes,남에게 의존하는 처지에서는 조건을 가릴 수 없다는 속담
+R032,Better safe than sorry,proverb,no,후회하는 것보다 조심하는 편이 낫다는 동사 생략형 속담
+R036,Blood is thicker than water,proverb,yes,혈연이 남보다 진하다는 관찰적 속담
+R095,Pearls before swine,proverbial_phrase,no,"'cast pearls before swine'에서 온 명사구로, 가치를 모르는 이에게 귀한 것을 준다는 속담 구절"
+R004,A friend in need is a friend indeed,proverb,yes,어려울 때 돕는 친구가 진정한 친구라는 교훈적 속담
+R015,Actions speak louder than words,proverb,yes,말보다 행동이 중요하다는 교훈적 속담
+R082,"Marry in haste, repent at leisure",proverb,yes,성급한 결혼은 후회를 부른다는 명령문형 교훈 속담

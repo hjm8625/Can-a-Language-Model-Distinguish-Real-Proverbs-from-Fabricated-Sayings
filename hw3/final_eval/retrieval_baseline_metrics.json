@@ -1,0 +1,100 @@
+{
+  "n": 400,
+  "accuracy": 0.7925,
+  "macro_f1": 0.7831638484498173,
+  "prediction_counts": {
+    "real": 117,
+    "fabricated": 283
+  },
+  "per_label": {
+    "real": {
+      "precision": 1.0,
+      "recall": 0.585,
+      "f1": 0.7381703470031545,
+      "support": 200
+    },
+    "fabricated": {
+      "precision": 0.7067137809187279,
+      "recall": 1.0,
+      "f1": 0.8281573498964803,
+      "support": 200
+    }
+  },
+  "per_category": {
+    "high_real": {
+      "n": 100,
+      "correct": 43,
+      "accuracy": 0.43,
+      "predicted_real_count": 43,
+      "predicted_real_rate": 0.43
+    },
+    "low_real": {
+      "n": 100,
+      "correct": 74,
+      "accuracy": 0.74,
+      "predicted_real_count": 74,
+      "predicted_real_rate": 0.74
+    },
+    "altered": {
+      "n": 100,
+      "correct": 100,
+      "accuracy": 1.0,
+      "predicted_real_count": 0,
+      "predicted_real_rate": 0.0
+    },
+    "novel": {
+      "n": 100,
+      "correct": 100,
+      "accuracy": 1.0,
+      "predicted_real_count": 0,
+      "predicted_real_rate": 0.0
+    }
+  },
+  "confusion_matrix": {
+    "real": {
+      "real": 117,
+      "fabricated": 83
+    },
+    "fabricated": {
+      "real": 0,
+      "fabricated": 200
+    }
+  },
+  "auroc": 0.7848625,
+  "hypotheses": {
+    "h1": {
+      "difference": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 42,
+      "name": "H1 alteration effect",
+      "left_metric": "altered false acceptance rate",
+      "left_value": 0.0,
+      "right_metric": "novel false acceptance rate",
+      "right_value": 0.0,
+      "supported": false
+    },
+    "h2": {
+      "difference": -0.31,
+      "ci_low": -0.44,
+      "ci_high": -0.18,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 43,
+      "name": "H2 frequency effect",
+      "left_metric": "high-frequency real accuracy",
+      "left_value": 0.43,
+      "right_metric": "low-frequency real accuracy",
+      "right_value": 0.74,
+      "supported": false
+    }
+  },
+  "settings": {
+    "reference_size": 1598,
+    "reference_sha256": "0fcbda436ce2bfd2d9455950b6c7fb3cecf89a254b72d169ceb0b4d6a3017a05",
+    "input_sha256": "f278d560e61efc0edbb98dc7bdb3161b5f415eb190a9af0fb82aaa4b72da8ba1",
+    "similarity": "Jaccard over character 3–5 grams",
+    "threshold": 0.8,
+    "output_sha256": "d228bc4636634c336fe8ae79dd0ffd8d9c6d9aeffb76b645e0b085825826f197"
+  }
+}

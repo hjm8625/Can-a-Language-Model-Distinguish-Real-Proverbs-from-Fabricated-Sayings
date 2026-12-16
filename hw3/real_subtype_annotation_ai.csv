@@ -1,0 +1,101 @@
+﻿item_id,expression,subtype,sentence_complete,notes
+R043,Clutch at straws,idiom,no,
+R042,Cleanliness is next to godliness,proverb,yes,
+R092,One swallow doesn't make a summer,proverb,yes,
+R010,A rolling stone gathers no moss,proverb,yes,
+R066,"If the shoe fits, wear it",proverb,yes,
+R051,Easy come easy go,proverb,no,독립적으로 쓰이는 속담. 두 압축 절의 주어와 연결 성분이 생략됨.
+R002,A change is as good as a rest,proverb,yes,
+R071,Keep your powder dry,idiom,no,대비하라는 관용적 동사구로 해석. 독립 명령문이나 속담으로도 읽을 수 있음.
+R016,All that glitters is not gold,proverb,yes,
+R079,Make hay while the sun shines,proverb,yes,
+R074,Less is more,saying,yes,일반 원칙을 압축한 경구. 정착된 속담과 범주가 겹칠 수 있음.
+R011,A stitch in time saves nine,proverb,yes,
+R056,Fight fire with fire,idiom,no,관용적 전략을 뜻하는 동사구로 해석. 교훈형 명령문이나 속담으로도 읽을 수 있음.
+R057,Forewarned is forearmed,proverb,yes,
+R073,Know on which side your bread is buttered,idiom,no,자신의 이익이 어디에 있는지 알다는 관용적 동사구로 해석. 독립 명령문으로도 읽을 수 있음.
+R046,Curiosity killed the cat,proverb,yes,
+R049,Don't count your chickens before they hatch,proverb,yes,
+R093,"Out of sight, out of mind",proverb,no,정착된 교훈형 속담. 제시형은 병렬 전치사구.
+R077,Let the cat out of the bag,idiom,no,
+R038,Business before pleasure,proverb,no,
+R031,Better late than never,proverb,no,관습적으로 독립 발화가 가능한 속담. 제시형에는 주절의 주어와 동사가 생략됨.
+R022,"An eye for an eye, a tooth for a tooth",uncertain,no,독립 격언으로 쓰이지만 문장이 생략된 인용구 또는 속담 표현으로도 볼 수 있어 유형 보류.
+R033,Between two stools,proverbial_phrase,no,더 긴 정형 표현의 일부. 제시된 문자열은 전치사구.
+R097,Pride comes before a fall,proverb,yes,
+R081,Many a true word is spoken in jest,proverb,yes,
+R050,"Don't get mad, get even",saying,yes,조언형 정형 표현으로 분류. 속담으로도 분류할 수 있음.
+R084,"More haste, less speed",proverb,no,정착된 교훈형 속담으로 분류. 비교되는 두 구에 동사가 생략됨.
+R027,Beauty is in the eye of the beholder,proverb,yes,
+R088,No rest for the wicked,saying,no,독립 발화로 쓰이는 정형 표현이며 제시형은 명사구.
+R034,Birds of a feather flock together,proverb,yes,
+R009,A problem shared is a problem halved,proverb,yes,
+R048,Discretion is the better part of valour,proverb,yes,
+R060,Great minds think alike,saying,yes,
+R064,Honesty is the best policy,proverb,yes,
+R075,Let bygones be bygones,proverb,yes,독립적인 권고형 속담으로 분류. 명령문으로 완결되며 관용구로도 볼 수 있음.
+R045,Cry wolf,idiom,no,
+R099,Put your best foot forward,idiom,no,
+R053,Every cloud has a silver lining,proverb,yes,
+R086,Necessity is the mother of invention,proverb,yes,
+R013,Absence makes the heart grow fonder,proverb,yes,
+R037,Boys will be boys,saying,yes,
+R024,Any port in a storm,uncertain,no,독립 속담의 생략형과 속담 표현의 경계 사례. 제시형에는 동사가 없음.
+R040,Charity begins at home,proverb,yes,
+R041,Children should be seen and not heard,proverb,yes,
+R019,All's well that ends well,proverb,yes,
+R067,"If you can't stand the heat, get out of the kitchen",proverb,yes,
+R062,Half a loaf is better than no bread,proverb,yes,
+R061,Great oaks from little acorns grow,proverb,yes,
+R008,A place for everything and everything in its place,proverb,no,정착된 교훈형 속담으로 분류. 두 명사구로 구성되며 동사가 생략됨.
+R035,Bite the hand that feeds you,idiom,no,관용적 동사구의 인용형으로 해석. 문자 그대로 명령문으로 읽을 수 있어 경계 사례.
+R100,Rob Peter to pay Paul,idiom,no,
+R047,Cut off your nose to spite your face,idiom,no,관용적 동사구의 인용형으로 해석. 독립 명령문으로 읽을 여지도 있음.
+R003,A fool and his money are soon parted,proverb,yes,
+R052,Enough is enough,saying,yes,
+R017,All work and no play makes Jack a dull boy,proverb,yes,
+R039,Carpe diem,saying,yes,영어에서 인용되는 라틴어 격언. 원어에서는 완전한 명령문.
+R059,Glass half full,idiom,no,낙관적 관점을 뜻하는 축약 관용구. 제시형에는 정동사가 없음.
+R069,Jack of all trades,idiom,no,
+R023,An ill wind,proverbial_phrase,no,더 긴 속담의 축약형. 제시된 문자열은 명사구.
+R063,He who laughs last laughs longest,proverb,yes,
+R025,As thick as thieves,idiom,no,
+R006,A nod is as good as a wink,proverb,yes,
+R007,A penny saved is a penny earned,proverb,yes,
+R068,It never rains but it pours,proverb,yes,
+R083,Mend fences,idiom,no,
+R020,An apple a day keeps the doctor away,proverb,yes,
+R080,Man's best friend,saying,no,개를 지칭하는 관습적 별칭. 제시형은 명사구.
+R044,Crime doesn't pay,proverb,yes,
+R091,One man's meat is another man's poison,proverb,yes,
+R021,An Englishman's home is his castle,proverb,yes,
+R001,A bird in the hand is worth two in the bush,proverb,yes,
+R096,Practice makes perfect,proverb,yes,
+R058,Give a dog a bad name and hang him,proverb,yes,
+R094,Out of the frying pan into the fire,proverbial_phrase,no,통상 확장된 형태로도 쓰이는 속담 표현. 제시형은 병렬 전치사구.
+R054,Every dog has its day,proverb,yes,
+R090,One good turn deserves another,proverb,yes,
+R026,Beat swords into ploughshares,idiom,no,관용적 동사구의 인용형으로 해석. 독립 명령문으로 쓰일 가능성도 있음.
+R072,Knickers in a twist,idiom,no,
+R085,Murphy's Law,saying,no,격언 자체의 내용을 진술하는 문장 대신 그 격언을 가리키는 명칭.
+R078,Look before you leap,proverb,yes,
+R065,"If it ain't broke, don't fix it",proverb,yes,
+R030,Behind every great man there's a great woman,proverb,yes,
+R028,Beauty is only skin deep,proverb,yes,
+R089,"Once bitten, twice shy",proverb,no,정착된 교훈형 속담. 제시형에는 주어와 정동사가 생략됨.
+R098,Put the cart before the horse,idiom,no,
+R005,A leopard cannot change its spots,proverb,yes,
+R055,Familiarity breeds contempt,proverb,yes,
+R076,Let sleeping dogs lie,proverb,yes,독립적인 권고형 속담으로 분류. 명령문으로 완결되며 관용구로도 볼 수 있음.
+R012,A watched pot never boils,proverb,yes,
+R070,Jam tomorrow,proverbial_phrase,no,실현되지 않는 미래의 보상을 가리키는 인용 유래 명사구.
+R087,Never look a gift horse in the mouth,proverb,yes,
+R014,Accidents will happen,saying,yes,
+R018,All's fair in love and war,proverb,yes,
+R029,Beggars can't be choosers,proverb,yes,
+R032,Better safe than sorry,proverb,no,관습적으로 독립 발화가 가능한 속담. 제시형에는 주절의 주어와 동사가 생략됨.
+R036,Blood is thicker than water,proverb,yes,
+R095,Pearls before swine,proverbial_phrase,no,통상 동사를 포함한 형태로도 쓰이는 속담 표현. 제시형에는 동사가 없음.
+R004,A friend in need is a friend indeed,proverb,yes,
+R015,Actions speak louder than words,proverb,yes,
+R082,"Marry in haste, repent at leisure",proverb,yes,
