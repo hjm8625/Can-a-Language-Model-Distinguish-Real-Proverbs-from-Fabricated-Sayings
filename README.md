@@ -1,8 +1,8 @@
-# Our Ancestors Never Said That: Can a Language Model Distinguish Real Proverbs from Fabricated Sayings?
+# Our Ancestors Never Said That: Can a Language Model Distinguish Established English Expressions from Fabricated Sayings?
 
-This repository contains the dataset, Colab notebook, inference code, saved predictions, and evaluation outputs for a study of whether Qwen2.5-3B-Instruct can distinguish established English expressions from fabricated proverb-like sayings.
+The final HW3 study evaluates three language models and a Wiktionary retrieval baseline on 400 established and fabricated English expressions. See the [HW3 experiment files and reproduction commands](hw3/README.md).
 
-## Main results
+## HW2 pilot results
 
 | System | Accuracy | Macro-F1 | Real accuracy | Fabricated accuracy |
 |---|---:|---:|---:|---:|
@@ -15,7 +15,7 @@ This repository contains the dataset, Colab notebook, inference code, saved pred
 - Low-frequency real accuracy: 84%
 - Label-order agreement: 95% (38/40)
 
-## Recommended execution
+## Reproducing the HW2 pilot
 
 Open `nlp_hw2.ipynb` in Google Colab, select a GPU runtime, and run the cells from top to bottom. The notebook performs the following steps:
 
@@ -167,7 +167,3 @@ Yang, An, et al. 2024. Qwen2.5 Technical Report. arXiv preprint arXiv:2412.15115
 ## Course Project
 
 This project was conducted as part of the Natural Language Processing course at Hanyang University (HYU).
-
-## HW3 final experiments
-
-See [the HW3 experiment files and reproduction commands](hw3/README.md).
